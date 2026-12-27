@@ -1,0 +1,2641 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ru\n"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "New Debug Project..."
+msgstr "Новый проект отладки..."
+
+msgid "New Debug Project"
+msgstr "Новый проект отладки"
+
+msgid "Open File..."
+msgstr "Открыть файл..."
+
+msgid "Open File"
+msgstr "Открыть файл"
+
+msgid "Attach to Process..."
+msgstr "Подключиться к процессу..."
+
+msgid "Attach to Process"
+msgstr "Подключиться к процессу"
+
+msgid "Exit"
+msgstr "Выход"
+
+msgid "Recent Files"
+msgstr "Недавние файлы"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Debug"
+msgstr "Отладка"
+
+msgid "Run (F5)"
+msgstr "Продолжить (F5)"
+
+msgid "Step (F10)"
+msgstr "Шаг (F10)"
+
+msgid "Pause (F6)"
+msgstr "Пауза (F6)"
+
+msgid "Breakpoint (F9)"
+msgstr "Точка останова (F9)"
+
+msgid "Trace..."
+msgstr "Трассировка..."
+
+msgid "End Session"
+msgstr "Завершить сеанс"
+
+msgid "View"
+msgstr "Вид"
+
+msgid "Code and Registers"
+msgstr "Код и регистры"
+
+msgid "Memory and Stack"
+msgstr "Память и стек"
+
+msgid "Reset Layout"
+msgstr "Сбросить расположение"
+
+msgid "Hex: 8 bytes per row"
+msgstr "Hex: 8 байт в строке"
+
+msgid "Hex row width"
+msgstr "Ширина строки Hex"
+
+msgid "Hex: 16 bytes per row"
+msgstr "Hex: 16 байт в строке"
+
+msgid "Hex: 24 bytes per row"
+msgstr "Hex: 24 байта в строке"
+
+msgid "Hex: 32 bytes per row"
+msgstr "Hex: 32 байта в строке"
+
+msgid "Hex: 48 bytes per row"
+msgstr "Hex: 48 байт в строке"
+
+msgid "Hex: 64 bytes per row"
+msgstr "Hex: 64 байта в строке"
+
+msgid "Options"
+msgstr "Настройки"
+
+msgid "Colors and fonts..."
+msgstr "Цвета и шрифты..."
+
+msgid "Preferences..."
+msgstr "Параметры..."
+
+msgid "Path:"
+msgstr "Путь:"
+
+msgid "Open..."
+msgstr "Открыть"
+
+msgid "Launch"
+msgstr "Запуск"
+
+msgid "Attach"
+msgstr "Подкл."
+
+msgid "Emulator"
+msgstr "Эмулятор"
+
+msgid "Format:"
+msgstr "Формат:"
+
+msgid "Run"
+msgstr "Пуск"
+
+msgid "Pass"
+msgstr "Проп."
+
+msgid "Step"
+msgstr "Шаг"
+
+msgid "Trace"
+msgstr "Трасса"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "End"
+msgstr "Стоп"
+
+msgid "Registers"
+msgstr "Регистры"
+
+msgid "Disasm"
+msgstr "Дизасм."
+
+msgid "Disassembly"
+msgstr "Дизассемблер"
+
+msgid "Stack"
+msgstr "Стек"
+
+msgid "BP type:"
+msgstr "Тип ТО:"
+
+msgid "Access:"
+msgstr "Доступ:"
+
+msgid "Size:"
+msgstr "Байт:"
+
+msgid "Repeat:"
+msgstr "Повтор:"
+
+msgid "Count:"
+msgstr "Число:"
+
+msgid "Opcode:"
+msgstr "Код:"
+
+msgid "Program output:"
+msgstr "Вывод программы:"
+
+msgid "Stopped."
+msgstr "Остановка."
+
+msgid "empty = PC"
+msgstr "пусто = PC"
+
+msgid "address required"
+msgstr "нужен адрес"
+
+msgid "Processing debugger command..."
+msgstr "Обработка команды отладчика..."
+
+msgid "Running. Pause/F6 requests a stop."
+msgstr "Выполнение. Пауза/F6 для остановки."
+
+msgid "File > Open File to start a debug project; File > Attach to Process for a running target."
+msgstr "Файл → Открыть файл для запуска отладки или Файл → Подключиться к процессу."
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Interface"
+msgstr "Интерфейс"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "System"
+msgstr "Системная"
+
+msgid "Light"
+msgstr "Светлая"
+
+msgid "Dark"
+msgstr "Тёмная"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Interface fonts"
+msgstr "Шрифты интерфейса"
+
+msgid "Controls"
+msgstr "Элементы управления"
+
+msgid "Tables"
+msgstr "Таблицы"
+
+msgid "Trees"
+msgstr "Деревья"
+
+msgid "Text fields"
+msgstr "Поля ввода"
+
+msgid "Disasm, Hex, Stack and Registers have their own font settings."
+msgstr "Шрифты дизассемблера, Hex, стека и регистров задаются на отдельных страницах."
+
+msgid "Reset General"
+msgstr "Сбросить общие настройки"
+
+msgid "Reset font"
+msgstr "Сбросить шрифт"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Restore defaults"
+msgstr "По умолчанию"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Reset colors"
+msgstr "Сбросить цвета"
+
+msgid "Reset color"
+msgstr "Сбросить цвет"
+
+msgid "Remove rule"
+msgstr "Убрать правило"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Transparent"
+msgstr "Прозрачный"
+
+msgid "Foreground"
+msgstr "Цвет текста"
+
+msgid "Background"
+msgstr "Цвет фона"
+
+msgid "Group"
+msgstr "Группа"
+
+msgid "Element"
+msgstr "Элемент"
+
+msgid "Preview"
+msgstr "Образец"
+
+msgid "Highlight disassembly"
+msgstr "Подсветка дизассемблера"
+
+msgid "Highlight Hex"
+msgstr "Подсветка Hex"
+
+msgid "Highlight Stack"
+msgstr "Подсветка стека"
+
+msgid "Highlight Registers"
+msgstr "Подсветка регистров"
+
+msgid "Override a single mnemonic"
+msgstr "Цвет отдельной команды"
+
+msgid "Override a single byte"
+msgstr "Цвет отдельного байта"
+
+msgid "Override an address or SP offset"
+msgstr "Цвет адреса или смещения SP"
+
+msgid "Override a single register"
+msgstr "Цвет отдельного регистра"
+
+msgid "Program path"
+msgstr "Путь к программе"
+
+msgid "Browse..."
+msgstr "Обзор..."
+
+msgid "Arguments"
+msgstr "Аргументы"
+
+msgid "Working directory (empty: current debugger directory)"
+msgstr "Рабочая папка (пусто: текущая папка отладчика)"
+
+msgid "Folder..."
+msgstr "Папка..."
+
+msgid "Debugger backend"
+msgstr "Движок отладки"
+
+msgid "Program format"
+msgstr "Формат программы"
+
+msgid "Initial stop"
+msgstr "Начальная остановка"
+
+msgid "Default breakpoint type"
+msgstr "Тип точки останова"
+
+msgid "Disassembler (x86 CPU)"
+msgstr "Дизассемблер (x86)"
+
+msgid "Assembly syntax (x86)"
+msgstr "Синтаксис (x86)"
+
+msgid "Capture program output"
+msgstr "Перехватывать вывод программы"
+
+msgid "Kill target if tracer exits (PTRACE_O_EXITKILL)"
+msgstr "Завершать процесс при выходе (PTRACE_O_EXITKILL)"
+
+msgid "Start debugging"
+msgstr "Начать отладку"
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "Value"
+msgstr "Значение"
+
+msgid "Register"
+msgstr "Регистр"
+
+msgid "Bytes"
+msgstr "Байты"
+
+msgid "Instruction"
+msgstr "Команда"
+
+msgid "Comment"
+msgstr "Комментарий"
+
+msgid "String"
+msgstr "Строка"
+
+msgid "Listing"
+msgstr "Листинг"
+
+msgid "Instruction bytes"
+msgstr "Байты команды"
+
+msgid "Current instruction"
+msgstr "Текущая команда"
+
+msgid "Position marker"
+msgstr "Метка позиции"
+
+msgid "Selected marker"
+msgstr "Метка выбора"
+
+msgid "Breakpoint marker"
+msgstr "Метка останова"
+
+msgid "Operands"
+msgstr "Операнды"
+
+msgid "Immediate value"
+msgstr "Константа"
+
+msgid "Memory offset"
+msgstr "Смещение"
+
+msgid "Branch target"
+msgstr "Цель перехода"
+
+msgid "References"
+msgstr "Ссылки"
+
+msgid "Instructions"
+msgstr "Команды"
+
+msgid "Other instructions"
+msgstr "Прочие команды"
+
+msgid "Data transfer"
+msgstr "Пересылка данных"
+
+msgid "Arithmetic"
+msgstr "Арифметика"
+
+msgid "Logic and shifts"
+msgstr "Логика и сдвиги"
+
+msgid "Compare and test"
+msgstr "Сравнение и тест"
+
+msgid "Prefixes"
+msgstr "Префиксы"
+
+msgid "Conditional jumps"
+msgstr "Условные переходы"
+
+msgid "Jump"
+msgstr "Переход"
+
+msgid "Call"
+msgstr "Вызов"
+
+msgid "Return"
+msgstr "Возврат"
+
+msgid "Push"
+msgstr "Запись в стек"
+
+msgid "Pop"
+msgstr "Чтение из стека"
+
+msgid "No operation"
+msgstr "Пустая команда"
+
+msgid "Breakpoint"
+msgstr "Точка останова"
+
+msgid "System calls"
+msgstr "Системные вызовы"
+
+msgid "Other registers"
+msgstr "Прочие регистры"
+
+msgid "High bytes"
+msgstr "Старшие байты"
+
+msgid "Zero"
+msgstr "Ноль"
+
+msgid "All bits set"
+msgstr "Все биты установлены"
+
+msgid "Printable ASCII"
+msgstr "Печатные ASCII"
+
+msgid "Control bytes"
+msgstr "Управляющие байты"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Printable text"
+msgstr "Печатный текст"
+
+msgid "Non-printable"
+msgstr "Непечатные"
+
+msgid "Extended text"
+msgstr "Расширенный текст"
+
+msgid "Zero value"
+msgstr "Нулевое значение"
+
+msgid "Stack pointer"
+msgstr "Указатель стека"
+
+msgid "Changes"
+msgstr "Изменения"
+
+msgid "Changed value"
+msgstr "Изменённое значение"
+
+msgid "Change marker"
+msgstr "Метка изменения"
+
+msgid "SP offset"
+msgstr "Смещение SP"
+
+msgid "String preview"
+msgstr "Просмотр строки"
+
+msgid "Names"
+msgstr "Имена"
+
+msgid "General registers"
+msgstr "Общие регистры"
+
+msgid "Instruction pointer"
+msgstr "Указатель команд"
+
+msgid "Stack and frame"
+msgstr "Стек и кадр"
+
+msgid "Segments"
+msgstr "Сегменты"
+
+msgid "Flags"
+msgstr "Флаги"
+
+msgid "Values"
+msgstr "Значения"
+
+msgid "Copy address"
+msgstr "Копировать адрес"
+
+msgid "Copy value"
+msgstr "Копировать значение"
+
+msgid "Copy all registers"
+msgstr "Копировать все регистры"
+
+msgid "Follow in Hex"
+msgstr "Перейти в Hex"
+
+msgid "Follow in Disasm"
+msgstr "Перейти к коду"
+
+msgid "_Cancel"
+msgstr "_Отмена"
+
+msgid "_Open"
+msgstr "_Открыть"
+
+msgid "_Select"
+msgstr "_Выбрать"
+
+msgid "Select Folder"
+msgstr "Выбор папки"
+
+msgid "Software"
+msgstr "Программная"
+
+msgid "Hardware"
+msgstr "Аппаратная"
+
+msgid "Hidden"
+msgstr "Скрытая"
+
+msgid "Always"
+msgstr "Всегда"
+
+msgid "One-shot"
+msgstr "Однократно"
+
+msgid "Count"
+msgstr "Счётчик"
+
+msgid "Read"
+msgstr "Чтение"
+
+msgid "Write"
+msgstr "Запись"
+
+msgid "Read-write"
+msgstr "Чтение-запись"
+
+msgid "Execute"
+msgstr "Выполнение"
+
+msgid "Default"
+msgstr "Стандарт"
+
+msgid "Offset"
+msgstr "Смещение"
+
+msgid "Symbols"
+msgstr "Символы"
+
+msgid "Reset settings on all pages"
+msgstr "Сбросить настройки всех страниц"
+
+msgid "Shortcuts"
+msgstr "Горячие клавиши"
+
+msgid "Shortcut"
+msgstr "Сочетание"
+
+msgid "Action"
+msgstr "Действие"
+
+msgid "Search actions or shortcuts"
+msgstr "Найти действие или сочетание"
+
+msgid "Press a key combination"
+msgstr "Нажмите сочетание клавиш"
+
+msgid "Reset shortcut"
+msgstr "Сбросить"
+
+msgid "Reset shortcuts"
+msgstr "Сбросить все клавиши"
+
+msgid "Could not save shortcuts."
+msgstr "Не удалось сохранить горячие клавиши."
+
+msgid "Fix the syntax in shortcuts.ini before saving."
+msgstr "Перед сохранением исправьте синтаксис в shortcuts.ini."
+
+msgid "Already assigned to"
+msgstr "Уже назначено для"
+
+msgid "Use a function key or a combination with Ctrl, Alt or Meta."
+msgstr "Нажмите функциональную клавишу или сочетание с Ctrl, Alt или Meta."
+
+msgid "Clear recent files"
+msgstr "Очистить список недавних файлов"
+
+msgid "Running."
+msgstr "Выполнение."
+
+msgid "Navigation"
+msgstr "Переходы"
+
+msgid "Go to address..."
+msgstr "Перейти к адресу..."
+
+msgid "Find register..."
+msgstr "Найти регистр..."
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Go to PC"
+msgstr "Перейти к PC"
+
+msgid "Go to FP"
+msgstr "Перейти к указателю кадра"
+
+msgid "Go to SP"
+msgstr "Перейти к SP"
+
+msgid "Toggle breakpoint"
+msgstr "Переключить точку останова"
+
+msgid "Follow in Stack"
+msgstr "Перейти в стек"
+
+msgid "Show stack slot in Hex"
+msgstr "Показать ячейку стека в Hex"
+
+msgid "Copy"
+msgstr "Копирование"
+
+msgid "Copy line"
+msgstr "Копировать строку"
+
+msgid "Copy bytes"
+msgstr "Копировать байты"
+
+msgid "Copy instruction"
+msgstr "Копировать команду"
+
+msgid "Copy comment"
+msgstr "Копировать комментарий"
+
+msgid "Copy register"
+msgstr "Копировать регистр"
+
+msgid "Copy string"
+msgstr "Копировать текст"
+
+msgid "Dump to file"
+msgstr "Сохранить в файл"
+
+msgid "Go to beginning"
+msgstr "Перейти в начало"
+
+msgid "Go to end"
+msgstr "Перейти в конец"
+
+msgid "Go to selection start"
+msgstr "К началу выделения"
+
+msgid "Go to selection end"
+msgstr "К концу выделения"
+
+msgid "Select all"
+msgstr "Выделить всё"
+
+msgid "Select row"
+msgstr "Выделить строку"
+
+msgid "Clear selection"
+msgstr "Снять выделение"
+
+msgid "Copy as hex"
+msgstr "Копировать в Hex"
+
+msgid "Copy as text"
+msgstr "Копировать как текст"
+
+msgid "Copy as C array"
+msgstr "Копировать как массив C"
+
+msgid "Copy offset"
+msgstr "Копировать смещение"
+
+msgid "Copy selection"
+msgstr "Копировать выделение"
+
+msgid "Context menu"
+msgstr "Контекстное меню"
+
+msgid "Double-click an action and press the new keys. Delete clears the shortcut."
+msgstr "Дважды щёлкните по действию и нажмите новое сочетание. Delete снимает назначение."
+
+msgid "Debugger"
+msgstr "Отладчик"
+
+msgid "Native debugger"
+msgstr "Системный отладчик"
+
+msgid "Program Entry Point"
+msgstr "Точка входа программы"
+
+msgid "None (run immediately)"
+msgstr "Без остановки"
+
+msgid "Process creation (loader)"
+msgstr "Создание процесса (загрузчик)"
+
+msgid "Program folder"
+msgstr "Папка программы"
+
+msgid "Debugger working directory"
+msgstr "Рабочая папка отладчика"
+
+msgid "Custom folder"
+msgstr "Другая папка"
+
+msgid "Working directory"
+msgstr "Рабочая папка"
+
+msgid "Auto (host CPU)"
+msgstr "Автоматически (процессор компьютера)"
+
+msgid "New debug projects"
+msgstr "Новые проекты отладки"
+
+msgid "Execution"
+msgstr "Выполнение"
+
+msgid "Native Linux launches"
+msgstr "Запуск в системном отладчике Linux"
+
+msgid "Optional arguments for the project dialog"
+msgstr "Аргументы для диалога нового проекта"
+
+msgid "Always enabled for thread and exec events: PTRACE_O_TRACECLONE, PTRACE_O_TRACEEXEC"
+msgstr "Для потоков и exec всегда включены PTRACE_O_TRACECLONE и PTRACE_O_TRACEEXEC"
+
+msgid "Reset Debugger"
+msgstr "Сбросить настройки отладчика"
+
+msgid "Choose an existing absolute folder."
+msgstr "Укажите полный путь к существующей папке."
+
+msgid "Check argument length and quoting."
+msgstr "Проверьте длину аргументов и кавычки."
+
+msgid "Could not save debugger defaults."
+msgstr "Не удалось сохранить настройки отладчика."
+
+
+msgid "Signals"
+msgstr "Сигналы"
+
+msgid "Stop"
+msgstr "Остановиться"
+
+msgid "Pass to program"
+msgstr "Передать программе"
+
+msgid "Ignore"
+msgstr "Игнорировать"
+
+msgid "Reset signals"
+msgstr "Сбросить сигналы"
+
+msgid "Cannot be intercepted"
+msgstr "Перехват невозможен"
+
+msgid "Real-time signal"
+msgstr "Сигнал реального времени"
+
+msgid "Reserved by libc"
+msgstr "Зарезервирован libc"
+
+msgid "Filter by signal name, number or description"
+msgstr "Поиск по названию, номеру или описанию сигнала"
+
+msgid "Native Linux execution only. Step and Trace stop on signals."
+msgstr "Только для системного отладчика Linux. При шаге и трассировке сигналы останавливают выполнение."
+
+msgid "Hangup"
+msgstr "Разрыв соединения"
+
+msgid "Interrupt"
+msgstr "Прерывание"
+
+msgid "Quit"
+msgstr "Выход"
+
+msgid "Illegal instruction"
+msgstr "Недопустимая инструкция"
+
+msgid "Trace/breakpoint trap"
+msgstr "Ловушка трассировки или точки останова"
+
+msgid "Aborted"
+msgstr "Аварийное завершение"
+
+msgid "Bus error"
+msgstr "Ошибка шины"
+
+msgid "Floating point exception"
+msgstr "Арифметическая ошибка"
+
+msgid "Killed"
+msgstr "Принудительное завершение"
+
+msgid "User defined signal 1"
+msgstr "Пользовательский сигнал 1"
+
+msgid "Segmentation fault"
+msgstr "Ошибка доступа к памяти"
+
+msgid "User defined signal 2"
+msgstr "Пользовательский сигнал 2"
+
+msgid "Broken pipe"
+msgstr "Разрыв канала"
+
+msgid "Alarm clock"
+msgstr "Сигнал таймера"
+
+msgid "Terminated"
+msgstr "Запрос завершения"
+
+msgid "Stack fault"
+msgstr "Ошибка стека"
+
+msgid "Child exited"
+msgstr "Изменение состояния дочернего процесса"
+
+msgid "Continued"
+msgstr "Продолжение выполнения"
+
+msgid "Stopped (signal)"
+msgstr "Остановка процесса"
+
+msgid "Stopped"
+msgstr "Остановка с терминала"
+
+msgid "Stopped (tty input)"
+msgstr "Чтение из терминала фоновым процессом"
+
+msgid "Stopped (tty output)"
+msgstr "Запись в терминал фоновым процессом"
+
+msgid "Urgent I/O condition"
+msgstr "Срочные данные сокета"
+
+msgid "CPU time limit exceeded"
+msgstr "Превышено время процессора"
+
+msgid "File size limit exceeded"
+msgstr "Превышен размер файла"
+
+msgid "Virtual timer expired"
+msgstr "Виртуальный таймер"
+
+msgid "Profiling timer expired"
+msgstr "Таймер профилирования"
+
+msgid "Window changed"
+msgstr "Изменение размера окна"
+
+msgid "I/O possible"
+msgstr "Ввод-вывод доступен"
+
+msgid "Power failure"
+msgstr "Сбой питания"
+
+msgid "Bad system call"
+msgstr "Недопустимый системный вызов"
+
+msgid "Events"
+msgstr "События"
+
+msgid "Stop execution on selected Linux events"
+msgstr "Останавливать выполнение при выбранных событиях Linux"
+
+msgid "Threads"
+msgstr "Потоки"
+
+msgid "Current Module Symbols"
+msgstr "Символы текущего модуля"
+
+msgid "Modules"
+msgstr "Модули"
+
+msgid "Processes"
+msgstr "Процессы"
+
+msgid "Thread created"
+msgstr "Создание потока"
+
+msgid "Thread exited"
+msgstr "Завершение потока"
+
+msgid "Module loaded"
+msgstr "Загрузка модуля"
+
+msgid "Module unloaded"
+msgstr "Выгрузка модуля"
+
+msgid "Child process created (fork)"
+msgstr "Создание дочернего процесса (fork)"
+
+msgid "Program image replaced (exec)"
+msgstr "Замена образа программы (exec)"
+
+msgid "After fork, the debugger stays with the parent process."
+msgstr "После fork отладчик продолжает работу с родительским процессом."
+
+msgid "Module tracking can slow execution. Changes take effect on resume."
+msgstr "Отслеживание модулей может замедлить работу. Настройки действуют после продолжения."
+
+msgid "Reset events"
+msgstr "Сбросить события"
+
+msgid "Breakpoints"
+msgstr "Точки останова"
+
+msgid "New breakpoints"
+msgstr "Новые точки останова"
+
+msgid "Hit policy"
+msgstr "Режим срабатывания"
+
+msgid "Hit count"
+msgstr "Число срабатываний"
+
+msgid "Software breakpoints"
+msgstr "Программные точки останова"
+
+msgid "Instruction (x86)"
+msgstr "Инструкция (x86)"
+
+msgid "Hardware breakpoints"
+msgstr "Аппаратные точки останова"
+
+msgid "Access"
+msgstr "Тип доступа"
+
+msgid "Data size (bytes)"
+msgstr "Размер данных (байт)"
+
+msgid "Only supported settings are used. Existing breakpoints stay unchanged."
+msgstr "Применяются только поддерживаемые параметры. Установленные точки останова не изменяются."
+
+msgid "Reset breakpoints"
+msgstr "Сбросить настройки точек останова"
+
+msgid "Breakpoint count must be a positive decimal number."
+msgstr "Введите положительное целое число срабатываний."
+
+msgid "Index and address"
+msgstr "Номер и адрес"
+
+msgid "Custom"
+msgstr "Свой формат"
+
+msgid "Invalid record format"
+msgstr "Неверный формат записи"
+
+msgid "Trace Output File"
+msgstr "Файл трассировки"
+
+msgid "Select"
+msgstr "Выбрать"
+
+msgid "Enter an instruction limit from 1 to 18446744073709551615."
+msgstr "Введите лимит инструкций от 1 до 18446744073709551615."
+
+msgid "Choose a file in an existing folder."
+msgstr "Выберите файл в существующей папке."
+
+msgid "Check the record format, register names and percent signs."
+msgstr "Проверьте формат записи, имена регистров и знаки процента."
+
+msgid "Instruction tracing"
+msgstr "Трассировка инструкций"
+
+msgid "Instruction limit"
+msgstr "Лимит инструкций"
+
+msgid "Write to file"
+msgstr "Записывать в файл"
+
+msgid "Output file"
+msgstr "Файл журнала"
+
+msgid "Relative paths use the debugger working directory. Existing files are preserved."
+msgstr "Относительный путь задаётся от рабочей папки отладчика. Файлы не перезаписываются."
+
+msgid "Log format"
+msgstr "Формат журнала"
+
+msgid "Record template"
+msgstr "Шаблон записи"
+
+msgid "%INDEX%  Instruction number     %PC%  Address     %RAX%  Register     %%  Percent"
+msgstr "%INDEX%  Номер инструкции     %PC%  Адрес     %RAX%  Регистр     %%  Процент"
+
+msgid "Sample record"
+msgstr "Пример записи"
+
+msgid "Reset trace"
+msgstr "Сбросить настройки трассировки"
+
+msgid "Automatically load symbols for native ELF programs"
+msgstr "Автоматически загружать символы для ELF в системном отладчике"
+
+msgid "Read ELF symbol tables (.symtab and .dynsym)"
+msgstr "Читать таблицы символов ELF (.symtab и .dynsym)"
+
+msgid "Read DWARF debug information"
+msgstr "Читать отладочную информацию DWARF"
+
+msgid "Show source file and line in Disasm"
+msgstr "Показывать файл и строку исходного кода в дизассемблере"
+
+msgid "Show offsets from symbol addresses"
+msgstr "Показывать смещения относительно символов"
+
+msgid "Demangle C++ names"
+msgstr "Расшифровывать имена C++"
+
+msgid "Debug information folder"
+msgstr "Папка с отладочной информацией"
+
+msgid "Use up to 64 absolute paths, one per line (8191 bytes total)."
+msgstr "Укажите до 64 абсолютных путей, по одному в строке (всего до 8191 байта)."
+
+msgid "Debug information search paths"
+msgstr "Пути поиска отладочной информации"
+
+msgid "One folder per line. Files named by .gnu_debuglink are also searched beside the ELF and in .debug."
+msgstr "По одной папке в строке. Файлы из .gnu_debuglink также ищутся рядом с ELF и в папке .debug."
+
+msgid "Add folder..."
+msgstr "Добавить папку..."
+
+msgid "Clear paths"
+msgstr "Очистить пути"
+
+msgid "Reset symbols"
+msgstr "Сбросить настройки символов"
+
+msgid "Reload symbols for the stopped program on Apply or OK"
+msgstr "Загрузить символы остановленной программы при нажатии «Применить» или «ОК»"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Module"
+msgstr "Модуль"
+
+msgid "Base address"
+msgstr "Базовый адрес"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Path"
+msgstr "Путь"
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "On demand"
+msgstr "По запросу"
+
+msgid "Unavailable"
+msgstr "Недоступно"
+
+msgid "Loaded (ELF + DWARF)"
+msgstr "Загружены (ELF + DWARF)"
+
+msgid "Loaded (DWARF)"
+msgstr "Загружены (DWARF)"
+
+msgid "Loaded (ELF)"
+msgstr "Загружены (ELF)"
+
+msgid "Running — showing last stop"
+msgstr "Выполняется — данные последней остановки"
+
+msgid "No native Linux modules"
+msgstr "Нет нативных модулей Linux"
+
+msgid "File-backed address spans (hex)"
+msgstr "Диапазоны файловых отображений (hex)"
+
+msgid "Filter by module name or path"
+msgstr "Фильтр по имени модуля или пути"
+
+msgid "Copy path"
+msgstr "Копировать путь"
+
+msgid "Load symbols"
+msgstr "Загрузить символы"
+
+msgid "Unload symbols"
+msgstr "Выгрузить символы"
+
+msgid "Unloaded"
+msgstr "Выгружены"
+
+msgid "Symbols..."
+msgstr "Символы..."
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Function"
+msgstr "Функция"
+
+msgid "Data"
+msgstr "Данные"
+
+msgid "Constant"
+msgstr "Константа"
+
+msgid "Thunk"
+msgstr "Переходник"
+
+msgid "Label"
+msgstr "Метка"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "Public"
+msgstr "Публичный"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Total"
+msgstr "Всего"
+
+msgid " (incomplete)"
+msgstr " (неполный список)"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "Search by name, address or type"
+msgstr "Поиск по имени, адресу или типу"
+
+msgid "Set breakpoint"
+msgstr "Установить точку останова"
+
+msgid "Remove breakpoint"
+msgstr "Снять точку останова"
+
+msgid "Copy name"
+msgstr "Копировать имя"
+
+msgid "State"
+msgstr "Состояние"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Symbol"
+msgstr "Символ"
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid "Disable"
+msgstr "Отключить"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "No breakpoints"
+msgstr "Нет точек останова"
+
+msgid "Policy"
+msgstr "Режим"
+
+msgid "Hits"
+msgstr "Попадания"
+
+msgid "Edit breakpoint"
+msgstr "Изменить точку останова"
+
+msgid "Edit breakpoint..."
+msgstr "Изменить точку останова..."
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Copy symbol name"
+msgstr "Копировать имя символа"
+
+msgid "Enter a hexadecimal address."
+msgstr "Введите шестнадцатеричный адрес."
+
+msgid "Align the address to the selected size."
+msgstr "Выровняйте адрес по выбранному размеру."
+
+msgid "Count must exceed the current hit count."
+msgstr "Предел должен превышать текущее число попаданий."
+
+msgid "Cannot submit breakpoint changes."
+msgstr "Не удалось отправить изменения точки останова."
+
+msgid "Condition"
+msgstr "Условие"
+
+msgid "Invalid condition at position"
+msgstr "Ошибка в условии на позиции"
+
+msgid "Empty matches every hit"
+msgstr "Пустое поле — при каждом попадании"
+
+msgid "Log message"
+msgstr "Сообщение в журнал"
+
+msgid "Invalid log message at position"
+msgstr "Ошибка в шаблоне сообщения на позиции"
+
+msgid "Enter a message to log and continue without stopping."
+msgstr "Укажите сообщение, чтобы записать его и продолжить без остановки."
+
+msgid "Example: edi == 3 && dword[rsi] == 3\nMemory: byte, word, dword, qword or [address]"
+msgstr "Пример: edi == 3 && dword[rsi] == 3\nПамять: byte, word, dword, qword или [адрес]"
+
+msgid "Log"
+msgstr "Журнал"
+
+msgid "Visible rows"
+msgstr "Видимые строки"
+
+msgid "Logpoint"
+msgstr "Логирующая точка"
+
+msgid "Event"
+msgstr "Событие"
+
+msgid "Could not clear log"
+msgstr "Не удалось очистить журнал"
+
+msgid "Could not save log"
+msgstr "Не удалось сохранить журнал"
+
+msgid "Log saved"
+msgstr "Журнал сохранён"
+
+msgid "Save log"
+msgstr "Сохранить журнал"
+
+msgid "Search messages (Ctrl+F)"
+msgstr "Поиск по сообщениям (Ctrl+F)"
+
+msgid "All sources"
+msgstr "Все источники"
+
+msgid "Logpoints"
+msgstr "Логирующие точки"
+
+msgid "Save..."
+msgstr "Сохранить..."
+
+msgid "Copy selected rows or all visible rows"
+msgstr "Копировать выделенные или все видимые строки"
+
+msgid "Save visible rows (Ctrl+S)"
+msgstr "Сохранить видимые строки (Ctrl+S)"
+
+msgid "Source"
+msgstr "Источник"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Copy message"
+msgstr "Копировать сообщение"
+
+msgid "Enable breakpoint"
+msgstr "Включить точку останова"
+
+msgid "Disable breakpoint"
+msgstr "Отключить точку останова"
+
+msgid "Set conditional breakpoint..."
+msgstr "Установить условную точку останова..."
+
+msgid "Set logpoint..."
+msgstr "Установить логирующую точку..."
+
+msgid "New conditional breakpoint"
+msgstr "Новая условная точка останова"
+
+msgid "New logpoint"
+msgstr "Новая логирующая точка"
+
+msgid "Enter a condition."
+msgstr "Введите условие."
+
+msgid "Enter a log message."
+msgstr "Введите сообщение для журнала."
+
+msgid "A breakpoint already exists at this address."
+msgstr "По этому адресу уже есть точка останова."
+
+msgid "Set hardware watchpoint"
+msgstr "Установить аппаратную точку наблюдения"
+
+msgid "Remove hardware watchpoint"
+msgstr "Снять аппаратную точку наблюдения"
+
+msgid "1 byte"
+msgstr "1 байт"
+
+msgid "2 bytes"
+msgstr "2 байта"
+
+msgid "4 bytes"
+msgstr "4 байта"
+
+msgid "8 bytes"
+msgstr "8 байт"
+
+msgid "This target does not support this access mode."
+msgstr "Этот режим доступа недоступен для текущей цели."
+
+msgid "Edit hardware watchpoint..."
+msgstr "Изменить аппаратную точку наблюдения..."
+
+msgid "Enable hardware watchpoint"
+msgstr "Включить аппаратную точку наблюдения"
+
+msgid "Disable hardware watchpoint"
+msgstr "Отключить аппаратную точку наблюдения"
+
+msgid "Set conditional hardware watchpoint..."
+msgstr "Создать условную аппаратную точку наблюдения..."
+
+msgid "Set hardware logpoint..."
+msgstr "Создать аппаратную точку логирования..."
+
+msgid "Run to Cursor"
+msgstr "Выполнить до курсора"
+
+msgid "Run to Cursor (F4)"
+msgstr "Выполнить до курсора (F4)"
+
+msgid "Step Over"
+msgstr "Шаг с обходом"
+
+msgid "Step Over (F8)"
+msgstr "Шаг с обходом (F8)"
+
+msgid "Step Out"
+msgstr "Выйти из функции"
+
+msgid "Call Stack"
+msgstr "Стек вызовов"
+
+msgid "Select thread"
+msgstr "Выбрать поток"
+
+msgid "Copy TID"
+msgstr "Копировать TID"
+
+msgid "Copy row"
+msgstr "Копировать строку"
+
+msgid "Copy visible rows"
+msgstr "Копировать видимые строки"
+
+msgid "No active debug session."
+msgstr "Нет активного сеанса отладки."
+
+msgid "Pause the target to inspect its context."
+msgstr "Приостановите выполнение, чтобы просмотреть контекст."
+
+msgid "Selected / event"
+msgstr "Выбран / событие"
+
+msgid "Selected"
+msgstr "Выбран"
+
+msgid "Event thread"
+msgstr "Поток события"
+
+msgid "Paused"
+msgstr "Приостановлен"
+
+msgid "Frame pointers"
+msgstr "Указатели кадров"
+
+msgid "Filter rows (Ctrl+F)"
+msgstr "Фильтр строк (Ctrl+F)"
+
+msgid "Symbol / source"
+msgstr "Символ / исходный код"
+
+msgid "No established frame at this instruction."
+msgstr "На этой инструкции кадр не сформирован."
+
+msgid "Frame pointer outside the readable stack."
+msgstr "Указатель кадра за пределами доступного стека."
+
+msgid "Unverified return address."
+msgstr "Не удалось подтвердить адрес возврата."
+
+msgid "Frame limit reached."
+msgstr "Достигнут предел глубины стека."
+
+msgid "End of frame pointer chain."
+msgstr "Конец цепочки кадров."
+
+msgid "Frame walking requires native Linux x86 or x86-64."
+msgstr "Обход кадров доступен в нативном режиме Linux x86 и x86-64."
+
+msgid "Cannot read the process memory map."
+msgstr "Не удалось прочитать карту памяти процесса."
+
+msgid "Forward"
+msgstr "Вперёд"
+
+msgid "No earlier address in this pane."
+msgstr "Нет предыдущего адреса в этой панели."
+
+msgid "No later address in this pane."
+msgstr "Нет следующего адреса в этой панели."
+
+msgid "Pin Hex address"
+msgstr "Закрепить адрес Hex"
+
+msgid "Unpin Hex address"
+msgstr "Открепить адрес Hex"
+
+msgid "Hex pinned"
+msgstr "Hex закреплён"
+
+msgid "Copy qualified name"
+msgstr "Копировать имя с модулем"
+
+msgid "Copy module + offset"
+msgstr "Копировать модуль + смещение"
+
+msgid "No module contains this address."
+msgstr "Адрес не принадлежит загруженному модулю."
+
+msgid "No unwind information for the next frame."
+msgstr "Нет данных для восстановления следующего кадра."
+
+msgid "End of call stack."
+msgstr "Конец стека вызовов."
+
+msgid "Cannot recover the next frame safely."
+msgstr "Не удалось достоверно восстановить следующий кадр."
+
+msgid "Ambiguous frame pointer."
+msgstr "Указатель кадра неоднозначен."
+
+msgid "process-created"
+msgstr "создан процесс"
+
+msgid "process-exited"
+msgstr "процесс завершён"
+
+msgid "thread-created"
+msgstr "создан поток"
+
+msgid "thread-exited"
+msgstr "поток завершён"
+
+msgid "module-loaded"
+msgstr "модуль загружен"
+
+msgid "module-unloaded"
+msgstr "модуль выгружен"
+
+msgid "entry-point"
+msgstr "точка входа"
+
+msgid "breakpoint"
+msgstr "точка останова"
+
+msgid "breakpoint (no ID)"
+msgstr "точка останова (без номера)"
+
+msgid "single-step"
+msgstr "шаг"
+
+msgid "watchpoint"
+msgstr "точка наблюдения"
+
+msgid "exception"
+msgstr "исключение"
+
+msgid "output"
+msgstr "вывод"
+
+msgid "break-in"
+msgstr "пауза"
+
+msgid "fork"
+msgstr "создан дочерний процесс"
+
+msgid "input-required"
+msgstr "ожидание ввода"
+
+msgid "none"
+msgstr "нет события"
+
+msgid "The stopped context changed. Select the instruction again."
+msgstr "Контекст остановки изменился. Выберите инструкцию ещё раз."
+
+msgid "Select a decoded instruction in Disassembly."
+msgstr "Выберите распознанную инструкцию в дизассемблере."
+
+msgid "Already at the selected instruction."
+msgstr "Выполнение уже остановлено на выбранной инструкции."
+
+msgid "Step Over requires an x86 or x86-64 target."
+msgstr "Шаг с обходом доступен для x86 и x86-64."
+
+msgid "Cannot determine a safe return address. Use Step."
+msgstr "Не удалось определить адрес возврата. Используйте команду «Шаг»."
+
+msgid "Cannot inspect the current thread."
+msgstr "Не удалось прочитать состояние текущего потока."
+
+msgid "Stopped after 100000 instructions before reaching the destination."
+msgstr "После 100 000 инструкций выполнение остановлено. Целевой адрес не достигнут."
+
+msgid "The selected thread is no longer available."
+msgstr "Выбранный поток больше недоступен."
+
+msgid "Target state changed. Select the address again."
+msgstr "Состояние программы изменилось. Выберите адрес ещё раз."
+
+msgid "Select an instruction in Disassembly."
+msgstr "Выберите инструкцию в дизассемблере."
+
+msgid "Pause execution before sending another command."
+msgstr "Приостановите выполнение перед следующей командой."
+
+msgid "Step Into"
+msgstr "Шаг с заходом"
+
+msgid "Step Into (F10)"
+msgstr "Шаг с заходом (F10)"
+
+msgid "Exiting / event"
+msgstr "Завершается / событие"
+
+msgid "Memory"
+msgstr "Память"
+
+msgid "Native Linux · Trace and Memory"
+msgstr "Linux · Трассировка и память"
+
+msgid "Memory access"
+msgstr "Доступ к памяти"
+
+msgid "Memory size (bytes)"
+msgstr "Размер области (байты)"
+
+msgid "Enable the ELF helper in Debugger for one writable data page. Registered pages also support mprotect. Other addresses and Trace use single stepping."
+msgstr "Включите модуль ELF в разделе «Отладчик» для одной страницы данных. Для зарегистрированных страниц также доступен mprotect. Для остальных адресов и Trace используется пошаговый режим."
+
+msgid "Use mprotect for ELF data, heap and stack"
+msgstr "Использовать mprotect для данных ELF, кучи и стека"
+
+msgid "Monitor up to 64 private writable pages in a dynamic Linux ELF. Adds a helper thread."
+msgstr "Наблюдать до 64 приватных страниц с правом записи в динамическом ELF Linux. Добавляет служебный поток."
+
+msgid "Memory: mprotect"
+msgstr "Память: mprotect"
+
+msgid "Memory: single-step"
+msgstr "Память: пошагово"
+
+msgid "Memory Map"
+msgstr "Карта памяти"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Base"
+msgstr "Начало"
+
+msgid "End (exclusive)"
+msgstr "Конец (не включительно)"
+
+msgid "Permissions"
+msgstr "Права"
+
+msgid "File offset"
+msgstr "Смещение в файле"
+
+msgid "Filter by path, permissions or address (0x…)"
+msgstr "Поиск по пути, правам или адресу (0x…)"
+
+msgid "Pause a native Linux process to inspect its mappings."
+msgstr "Приостановите процесс Linux для просмотра карты памяти."
+
+msgid "Cannot read process mappings."
+msgstr "Не удалось прочитать карту памяти процесса."
+
+msgid "Display as"
+msgstr "Отображать как"
+
+msgid "Copy as"
+msgstr "Копировать как"
+
+msgid "Hexadecimal"
+msgstr "Шестнадцатеричное"
+
+msgid "Signed decimal"
+msgstr "Десятичное со знаком"
+
+msgid "Unsigned decimal"
+msgstr "Десятичное без знака"
+
+msgid "Binary"
+msgstr "Двоичное"
+
+msgid "Edit value..."
+msgstr "Изменить значение..."
+
+msgid "Edit value"
+msgstr "Изменить значение"
+
+msgid "Increment"
+msgstr "Увеличить на 1"
+
+msgid "Decrement"
+msgstr "Уменьшить на 1"
+
+msgid "Decimal or hexadecimal with 0x prefix"
+msgstr "Десятичное число или шестнадцатеричное с префиксом 0x"
+
+msgid "Register unavailable or changed. Refresh and retry."
+msgstr "Регистр недоступен или изменился. Обновите данные и повторите."
+
+msgid "Cannot verify register change."
+msgstr "Не удалось подтвердить изменение регистра."
+
+msgid "Stack word unavailable or not writable."
+msgstr "Слово стека недоступно для записи."
+
+msgid "Stack word changed. Refresh and retry."
+msgstr "Слово стека изменилось. Обновите данные и повторите."
+
+msgid "Stack edit failed. Original value intact."
+msgstr "Не удалось изменить стек. Исходное значение сохранено."
+
+msgid "Stack edit failed. Cannot verify original value."
+msgstr "Ошибка изменения стека. Проверьте исходное значение перед продолжением."
+
+msgid "Target unavailable or changed. Refresh and retry."
+msgstr "Состояние программы изменилось или недоступно. Обновите данные и повторите."
+
+msgid "Follow operand"
+msgstr "Перейти по адресу операнда"
+
+msgid "Copy operand address"
+msgstr "Скопировать адрес операнда"
+
+msgid "Changed byte"
+msgstr "Изменённый байт"
+
+msgid "Next changed byte"
+msgstr "Следующий изменённый байт"
+
+msgid "Previous changed byte"
+msgstr "Предыдущий изменённый байт"
+
+msgid "Copy changes"
+msgstr "Скопировать изменения"
+
+msgid "Patch lost"
+msgstr "Точка утрачена"
+
+msgid "Process Properties"
+msgstr "Свойства процесса"
+
+msgid "Process"
+msgstr "Процесс"
+
+msgid "Thread"
+msgstr "Поток"
+
+msgid "Property"
+msgstr "Свойство"
+
+msgid "Filter by property or value"
+msgstr "Поиск по свойству или значению"
+
+msgid "Pause a native Linux process to inspect its properties."
+msgstr "Приостановите процесс Linux в режиме нативной отладки для просмотра свойств."
+
+msgid "Cannot read process properties."
+msgstr "Не удалось прочитать свойства процесса."
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "Bookmark PC"
+msgstr "Добавить PC"
+
+msgid "Unmapped"
+msgstr "Не отображено"
+
+msgid "Ambiguous"
+msgstr "Несколько адресов"
+
+msgid "Edit label"
+msgstr "Изменить метку"
+
+msgid "Save label"
+msgstr "Сохранить метку"
+
+msgid "Filter by label, path or address"
+msgstr "Поиск по метке, пути или адресу"
+
+msgid "Bookmarks last until the debugger closes."
+msgstr "Закладки сохраняются до закрытия отладчика."
+
+msgid "Pause a native Linux process to follow bookmarks."
+msgstr "Для перехода по закладке приостановите процесс Linux в режиме нативной отладки."
+
+msgid "Choose a readable file-backed address."
+msgstr "Выберите доступный для чтения адрес в отображении файла."
+
+msgid "Use a single-line label of up to 255 bytes."
+msgstr "Введите метку в одну строку длиной до 255 байт."
+
+msgid "Bookmark limit reached."
+msgstr "Достигнут предел числа закладок."
+
+msgid "Cannot allocate bookmark."
+msgstr "Не удалось выделить память для закладки."
+
+msgid "Add bookmark"
+msgstr "Добавить закладку"
+
+msgid "Find in Hex..."
+msgstr "Поиск в Hex..."
+
+msgid "Find in Hex"
+msgstr "Поиск в Hex"
+
+msgid "Next match"
+msgstr "Следующее совпадение"
+
+msgid "Previous match"
+msgstr "Предыдущее совпадение"
+
+msgid "Use selection"
+msgstr "Взять выделение"
+
+msgid "Enter a search pattern."
+msgstr "Введите образец для поиска."
+
+msgid "Pattern exceeds 256 bytes."
+msgstr "Образец длиннее 256 байт."
+
+msgid "Enter pairs of hex digits or ? wildcards."
+msgstr "Введите пары шестнадцатеричных цифр. Знак ? заменяет любую цифру."
+
+msgid "Cannot encode the search text."
+msgstr "Не удалось закодировать текст для поиска."
+
+msgid "Show Hex and pause the target to search."
+msgstr "Для поиска откройте Hex и приостановите программу."
+
+msgid "No matches in the current Hex view."
+msgstr "В текущем окне Hex совпадений нет."
+
+msgid "State Snapshot"
+msgstr "Снимок состояния"
+
+msgid "Copy report"
+msgstr "Копировать отчёт"
+
+msgid "Frozen at capture time. Review sensitive values before copying."
+msgstr "Снимок не обновляется. Перед копированием проверьте, нет ли в отчёте конфиденциальных данных."
+
+msgid "page"
+msgstr "стр."
+
+msgid "pages"
+msgstr "стр."
+
+msgid "Unsupported backend"
+msgstr "Неподдерживаемый движок"
+
+msgid "Trace or execute point enabled"
+msgstr "Включена точка трассировки или исполнения"
+
+msgid "Outside registered range"
+msgstr "Вне зарегистрированного диапазона"
+
+msgid "Page limit exceeded"
+msgstr "Превышен лимит страниц"
+
+msgid "Process exited"
+msgstr "Процесс завершён"
+
+msgid "Attached session"
+msgstr "Подключение к процессу"
+
+msgid "Page helper disabled"
+msgstr "Модуль mprotect отключён"
+
+msgid "Page helper unavailable"
+msgstr "Модуль mprotect недоступен"
+
+msgid "Waiting for page helper"
+msgstr "Ожидание модуля mprotect"
+
+msgid "Page size unavailable"
+msgstr "Размер страницы недоступен"
+
+msgid "No active data points"
+msgstr "Нет активных точек на данные"
+
+msgid "Memory map unavailable"
+msgstr "Карта памяти недоступна"
+
+msgid "Unsupported memory mapping"
+msgstr "Неподдерживаемая область памяти"
+
+msgid "Restart"
+msgstr "Перезапустить"
+
+msgid "Shared mapping"
+msgstr "Общая память"
+
+msgid "Executable mapping"
+msgstr "Исполняемая страница"
+
+msgid "Page is not read-write"
+msgstr "Нет прав на чтение и запись"
+
+msgid "Monitor memory"
+msgstr "Память служебного потока"
+
+msgid "Page is unmapped"
+msgstr "Страница не отображена"
+
+msgid "Memory monitoring inactive"
+msgstr "Наблюдение за памятью отключено"
+
+msgid "Protection batches"
+msgstr "Установок защиты"
+
+msgid "Instruction retries"
+msgstr "Повторов инструкций"
+
+msgid "Mapping checks"
+msgstr "Проверок отображений"
+
+msgid "Session totals. Retries include unrelated accesses on watched pages. Restart resets the counters."
+msgstr "Итоги сеанса. Учитываются повторы при обращениях к другим данным на отслеживаемых страницах. Перезапуск сбрасывает счётчики."
+
+msgid "Copy address range"
+msgstr "Копировать диапазон адресов"
+
+msgid "Copy all stack words"
+msgstr "Копировать все слова стека"
+
+msgid "Copy changed registers"
+msgstr "Копировать изменённые регистры"
+
+msgid "Copy changed stack words"
+msgstr "Копировать изменённые слова стека"
+
+msgid "Copy selection size"
+msgstr "Копировать размер выделения"
+
+msgid "Copy value details"
+msgstr "Копировать сведения о значении"
+
+msgid "Copy visible bytes"
+msgstr "Копировать видимые байты"
+
+msgid "Copy visible instructions"
+msgstr "Копировать видимые инструкции"
+
+msgid "Copy visible listing"
+msgstr "Копировать видимый листинг"
+
+msgid "Ctrl+F to search. Press Enter on an action to edit its shortcut. Delete clears it."
+msgstr "Ctrl+F — поиск. Enter — изменить сочетание для выбранного действия. Delete — удалить сочетание."
+
+msgid "Follow operand in Disasm"
+msgstr "Перейти к операнду в коде"
+
+msgid "Follow operand in Hex"
+msgstr "Перейти к операнду в Hex"
+
+msgid "Copy SP"
+msgstr "Копировать SP"
+
+msgid "Copy return address"
+msgstr "Копировать адрес возврата"
+
+msgid "Copy symbol / source"
+msgstr "Копировать символ и исходную строку"
+
+msgid "Event TID"
+msgstr "TID события"
+
+msgid "Follow SP in Hex"
+msgstr "Перейти по SP в Hex"
+
+msgid "Follow return in Disasm"
+msgstr "Перейти по адресу возврата в коде"
+
+msgid "Return address"
+msgstr "Адрес возврата"
+
+msgid "Selected TID"
+msgstr "Выбранный TID"
+
+msgid "Show PC in Memory Map"
+msgstr "Показать PC на карте памяти"
+
+msgid "Show SP in Memory Map"
+msgstr "Показать SP на карте памяти"
+
+msgid "Show in Modules"
+msgstr "Показать в модулях"
+
+msgid "Stop reason"
+msgstr "Причина остановки"
+
+msgid "Could not save CSV"
+msgstr "Не удалось сохранить CSV"
+
+msgid "Export CSV"
+msgstr "Экспорт в CSV"
+
+msgid "Export CSV..."
+msgstr "Экспорт в CSV..."
+
+msgid "Save all matching rows in the current order (Ctrl+S)"
+msgstr "Сохранить все найденные строки в текущем порядке (Ctrl+S)"
+
+msgid "Copy raw name"
+msgstr "Копировать исходное имя"
+
+msgid "Name, path, status, size or @address"
+msgstr "Имя, путь, состояние, размер или @адрес"
+
+msgid "Name, type, size, address or @address"
+msgstr "Имя, тип, размер, адрес или @адрес"
+
+msgid "Show in Memory Map"
+msgstr "Показать на карте памяти"
+
+msgid "Access + size"
+msgstr "Права и размер"
+
+msgid "Changed"
+msgstr "Изменено"
+
+msgid "New"
+msgstr "Добавлено"
+
+msgid "Path, mapping, permissions, @address or 0x…"
+msgstr "Путь, отображение, права, @адрес или 0x…"
+
+msgid "Remapped"
+msgstr "Отображено заново"
+
+msgid "Removed"
+msgstr "Удалено"
+
+msgid "Resized"
+msgstr "Изменён размер"
+
+msgid "Mapping"
+msgstr "Отображение"
+
+msgid "Change"
+msgstr "Изменение"
+
+msgid "Anonymous"
+msgstr "Анонимное"
+
+msgid "Special"
+msgstr "Специальное"
+
+msgid "Heap"
+msgstr "Куча"
+
+msgid "Private"
+msgstr "Частное"
+
+msgid "Shared"
+msgstr "Общее"
+
+msgid "Enlarge the debugger window."
+msgstr "Увеличьте окно отладчика."
+
+msgid "Changed bits"
+msgstr "Изменено битов"
+
+msgid "Restore original value"
+msgstr "Вернуть исходное значение"
+
+msgid "Enter a valid 64-bit integer."
+msgstr "Введите допустимое 64-битное целое число."
+
+msgid "Enter a valid 32-bit integer."
+msgstr "Введите допустимое 32-битное целое число."
+
+msgid "Return to the thread that caused the stop (Ctrl+E)"
+msgstr "Вернуться к потоку, вызвавшему остановку (Ctrl+E)"
+
+msgid "Last stop"
+msgstr "Последняя остановка"
+
+msgid "State, symbol, type, condition, log message or @address"
+msgstr "Состояние, символ, тип, условие, сообщение журнала или @адрес"
+
+msgid "Copy source path"
+msgstr "Копировать путь к исходному файлу"
+
+msgid "Copy source location"
+msgstr "Копировать путь и номер строки"
+
+msgid "Open source"
+msgstr "Открыть исходный файл"
+
+msgid "Source code"
+msgstr "Исходный код"
+
+msgid "Relative source path. Choose a local file."
+msgstr "Относительный путь к исходному файлу. Выберите локальный файл."
+
+msgid "Source file unavailable."
+msgstr "Исходный файл недоступен."
+
+msgid "Source file exceeds 2 MiB."
+msgstr "Размер исходного файла превышает 2 МиБ."
+
+msgid "Expected a non-empty UTF-8 text file."
+msgstr "Требуется непустой текстовый файл в кодировке UTF-8."
+
+msgid "Source line exceeds 16 KiB."
+msgstr "Длина строки превышает 16 КиБ."
+
+msgid "The recorded line is outside the local file."
+msgstr "Указанной строки нет в локальном файле."
+
+msgid "Choose local file"
+msgstr "Выбрать локальный файл"
+
+msgid "Source file exceeds 100,000 lines."
+msgstr "В исходном файле больше 100 000 строк."
+
+msgid "Invalid line number"
+msgstr "Неверный номер строки"
+
+msgid "Search wrapped"
+msgstr "Поиск продолжен с другого края файла"
+
+msgid "No matches"
+msgstr "Совпадений нет"
+
+msgid "Find in source (Ctrl+F)"
+msgstr "Поиск по коду (Ctrl+F)"
+
+msgid "Line number (Ctrl+G)"
+msgstr "Номер строки (Ctrl+G)"
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "Recorded line"
+msgstr "Строка из DWARF"
+
+msgid "Current Source Line"
+msgstr "Текущая строка исходного кода"
+
+msgid "Open source for the selected row (Ctrl+O)"
+msgstr "Открыть исходный файл для выбранной строки (Ctrl+O)"
+
+msgid "e.g."
+msgstr "Например,"
+
+msgid "SP-0x8, BP+0x10 or 0x7fff2020"
+msgstr "SP-0x8, BP+0x10 или 0x7fff2020"
+
+msgid "Enter a mnemonic such as mov."
+msgstr "Введите мнемонику, например mov."
+
+msgid "Invalid color in Disassembly."
+msgstr "Неверный цвет для дизассемблера."
+
+msgid "Enter a byte such as CC."
+msgstr "Введите байт, например CC."
+
+msgid "Invalid color in Hex."
+msgstr "Неверный цвет для Hex."
+
+msgid "Enter a slot such as SP-0x8, BP+0x10 or 0x7fff2020."
+msgstr "Введите адрес или смещение, например SP-0x8, BP+0x10 или 0x7fff2020."
+
+msgid "Invalid color in Stack."
+msgstr "Неверный цвет для стека."
+
+msgid "Enter a register such as RAX."
+msgstr "Введите регистр, например RAX."
+
+msgid "Invalid color in Registers."
+msgstr "Неверный цвет для регистров."
+
+msgid "Use six hex digits, e.g. #82CFFF."
+msgstr "Введите шесть шестнадцатеричных цифр, например #82CFFF."
+
+msgid "The rule list is full."
+msgstr "Список правил заполнен."
+
+msgid "Choose a font between 4 and 96 points."
+msgstr "Выберите размер шрифта от 4 до 96 пунктов."
+
+msgid "Could not restore the previous shortcuts."
+msgstr "Не удалось восстановить прежние сочетания клавиш."
+
+msgid "Could not apply or save colors. Check the configuration directory."
+msgstr "Не удалось применить или сохранить цвета. Проверьте папку настроек."
+
+msgid "Could not apply or save fonts. Check the configuration directory."
+msgstr "Не удалось применить или сохранить шрифты. Проверьте папку настроек."
+
+msgid "Save failed and some settings could not be restored."
+msgstr "Сохранение не удалось. Некоторые настройки не удалось восстановить."
+
+msgid "Could not restore the previous debugger settings."
+msgstr "Не удалось восстановить прежние настройки отладчика."
+
+msgid "Atari ST (unavailable)"
+msgstr "Atari ST (недоступно)"
+
+msgid "Auto (Generic AMD)"
+msgstr "Авто (Generic AMD)"
+
+msgid "Auto (Generic Intel)"
+msgstr "Авто (Generic Intel)"
+
+msgid "Auto (Generic x86)"
+msgstr "Авто (Generic x86)"
+
+msgid "Emulator (.NET CIL)"
+msgstr "Эмулятор (.NET CIL)"
+
+msgid "Emulator (ARM32)"
+msgstr "Эмулятор (ARM32)"
+
+msgid "Emulator (ARM64)"
+msgstr "Эмулятор (ARM64)"
+
+msgid "Emulator (ARM64e)"
+msgstr "Эмулятор (ARM64e)"
+
+msgid "Emulator (AmigaOS)"
+msgstr "Эмулятор (AmigaOS)"
+
+msgid "Emulator (Atari ST)"
+msgstr "Эмулятор (Atari ST)"
+
+msgid "Emulator (CP/M 8080)"
+msgstr "Эмулятор (CP/M 8080)"
+
+msgid "Emulator (CP/M Z80)"
+msgstr "Эмулятор (CP/M Z80)"
+
+msgid "Emulator (CPU only)"
+msgstr "Эмулятор (только процессор)"
+
+msgid "Emulator (Cell SPU)"
+msgstr "Эмулятор (Cell SPU)"
+
+msgid "Emulator (DOS loader)"
+msgstr "Эмулятор (загрузчик DOS)"
+
+msgid "Emulator (DOS)"
+msgstr "Эмулятор (DOS)"
+
+msgid "Emulator (Dalvik)"
+msgstr "Эмулятор (Dalvik)"
+
+msgid "Emulator (ELF function)"
+msgstr "Эмулятор (функция ELF)"
+
+msgid "Emulator (ELF initializer)"
+msgstr "Эмулятор (инициализатор ELF)"
+
+msgid "Emulator (FreeBSD)"
+msgstr "Эмулятор (FreeBSD)"
+
+msgid "Emulator (Linux)"
+msgstr "Эмулятор (Linux)"
+
+msgid "Emulator (MC6800)"
+msgstr "Эмулятор (MC6800)"
+
+msgid "Emulator (MC6809)"
+msgstr "Эмулятор (MC6809)"
+
+msgid "Emulator (MOS 6502)"
+msgstr "Эмулятор (MOS 6502)"
+
+msgid "Emulator (MS-DOS EXE)"
+msgstr "Эмулятор (MS-DOS EXE)"
+
+msgid "Emulator (OS/2)"
+msgstr "Эмулятор (OS/2)"
+
+msgid "Emulator (Win16)"
+msgstr "Эмулятор (Win16)"
+
+msgid "Emulator (Windows)"
+msgstr "Эмулятор (Windows)"
+
+msgid "Emulator (i386)"
+msgstr "Эмулятор (i386)"
+
+msgid "Emulator (macOS)"
+msgstr "Эмулятор (macOS)"
+
+msgid "Emulator (x86-64)"
+msgstr "Эмулятор (x86-64)"
+
+msgid "Real debugger"
+msgstr "Системный отладчик"
+
+msgid "Real debugger (Linux)"
+msgstr "Системный отладчик (Linux)"
+
+msgid "Real debugger (Windows)"
+msgstr "Системный отладчик (Windows)"
+
+msgid "Real debugger (host)"
+msgstr "Системный отладчик (текущая ОС)"
+
+msgid "Real debugger (macOS)"
+msgstr "Системный отладчик (macOS)"
+
+msgid "Program"
+msgstr "Программа"
+
+msgid "Arguments (leave empty for this target)"
+msgstr "Аргументы (для этой программы оставьте поле пустым)"
+
+msgid "After ELF initialization"
+msgstr "После инициализации ELF"
+
+msgid "Initializers only"
+msgstr "Только инициализаторы"
+
+msgid "Choose a function..."
+msgstr "Выберите функцию..."
+
+msgid "Choose an existing working directory."
+msgstr "Выберите существующую рабочую папку."
+
+msgid "A path or argument list is too long."
+msgstr "Слишком длинный путь или список аргументов."
+
+msgid "Choose a program to debug."
+msgstr "Выберите программу для отладки."
+
+msgid "No compatible debugger is available for this program."
+msgstr "Для этой программы нет совместимого отладчика."
+
+msgid "Choose a valid backend, format, and debug breakpoint."
+msgstr "Проверьте выбор движка, формата и начальной остановки."
+
+msgid "Argument list is too long for the selected export."
+msgstr "Список аргументов слишком длинный для выбранной функции."
+
+msgid "Choose an exported ELF function."
+msgstr "Выберите экспортируемую функцию ELF."
+
+msgid "This target has no command line. Clear the Arguments field."
+msgstr "Эта программа не поддерживает командную строку. Очистите поле «Аргументы»."
+
+msgid "Arguments contain an unterminated single quote."
+msgstr "В аргументах не закрыта одинарная кавычка."
+
+msgid "Arguments contain an unterminated double quote."
+msgstr "В аргументах не закрыта двойная кавычка."
+
+msgid "Arguments end with an incomplete backslash escape."
+msgstr "В конце аргументов после обратной косой черты нужен ещё один символ."
+
+msgid "DOS arguments cannot contain literal double quotes or line breaks."
+msgstr "Аргументы DOS не могут содержать двойные кавычки и переносы строк."
+
+msgid "OS/2 command exceeds 8192 bytes including program name and quoting."
+msgstr "Команда OS/2 длиннее 8192 байт с учётом имени программы и кавычек."
+
+msgid "Program compatibility changed. Review the settings and press Start again."
+msgstr "Совместимость программы изменилась. Проверьте настройки и снова нажмите «Начать отладку»."
+
+msgid "Check the project settings."
+msgstr "Проверьте настройки проекта."
+
+msgid "Emulation of this target is disabled in this build."
+msgstr "В этой сборке эмуляция такой программы отключена."
+
+msgid "No compiled debugger backend supports this target on this host."
+msgstr "В этой сборке нет движка отладки для запуска такой программы на текущей платформе."
+
+msgid "Invalid Atari ST relocation table. Check offsets, overlap and termination."
+msgstr "Неверная таблица перемещений Atari ST. Проверьте смещения, перекрытия и конец таблицы."
+
+msgid "Commodore PRG / MOS 6502 / flat memory / PC 0x1A60"
+msgstr "Commodore PRG / MOS 6502 / плоская память / PC 0x1A60"
+
+msgid "Atari PRG unavailable / choose MOS 6502 for code at 0x1A60"
+msgstr "Atari PRG недоступен / выберите MOS 6502 для кода по адресу 0x1A60"
+
+msgid "DOS stub only / x86 / MS-DOS"
+msgstr "Только заглушка DOS / x86 / MS-DOS"
+
+msgid "The host loader will validate this file; no emulator format was detected."
+msgstr "Формат для эмуляции не определён. Файл проверит системный загрузчик."
+
+msgid "8-bit stack"
+msgstr "Стек 8 бит"
+
+msgid "16-bit stack"
+msgstr "Стек 16 бит"
+
+msgid "32-bit stack"
+msgstr "Стек 32 бит"
+
+msgid "64-bit stack"
+msgstr "Стек 64 бит"
+
+msgid "128-bit stack"
+msgstr "Стек 128 бит"
+
+msgid "Universal Mach-O / i386 / CPU only"
+msgstr "Универсальный Mach-O / i386 / только процессор"
+
+msgid "Universal Mach-O / x86-64 / CPU only"
+msgstr "Универсальный Mach-O / x86-64 / только процессор"
+
+msgid "Universal Mach-O / ARM32 / CPU only"
+msgstr "Универсальный Mach-O / ARM32 / только процессор"
+
+msgid "Universal Mach-O / ARM64 / macOS"
+msgstr "Универсальный Mach-O / ARM64 / macOS"
+
+msgid "Universal Mach-O / ARM64e / macOS"
+msgstr "Универсальный Mach-O / ARM64e / macOS"
+
+msgid "Enter --export=NAME first in Arguments to select a long ELF function name."
+msgstr "Для функции с длинным именем укажите --export=ИМЯ в начале поля «Аргументы»."
+
+msgid "Select a function compatible with (argc, argv, envp).\nFor other exports, put --export=NAME first in Arguments."
+msgstr "Выберите функцию, совместимую с (argc, argv, envp).\nДля других функций укажите --export=ИМЯ в начале поля «Аргументы»."
+
+msgid "No ELF initializer. Open the executable that loads this library."
+msgstr "В ELF нет инициализатора. Откройте программу, которая загружает эту библиотеку."
+
+msgid "Cannot start this ET_DYN library alone. Open the executable that loads it."
+msgstr "Библиотеку ET_DYN нельзя запустить отдельно. Откройте программу, которая её загружает."
+
+msgid "The ELF header is incomplete or unsupported."
+msgstr "Заголовок ELF неполный или не поддерживается."
+
+msgid "Choose an ELF executable; relocatable objects cannot be launched."
+msgstr "Выберите исполняемый файл ELF. Перемещаемые объектные файлы запустить нельзя."
+
+msgid "This ELF OS ABI is not supported by the Linux debugging backends."
+msgstr "Движки отладки Linux не поддерживают этот ABI операционной системы ELF."
+
+msgid "Emulation unavailable for this ET_DYN image. Check the entry point, interpreter and dependencies."
+msgstr "Эмуляция этого образа ET_DYN недоступна. Проверьте точку входа, интерпретатор и зависимости."
+
+msgid "Cannot load this ARM ET_DYN image. Check the entry, interpreter and local dependencies."
+msgstr "Не удалось загрузить образ ARM ET_DYN. Проверьте точку входа, интерпретатор и локальные зависимости."
+
+msgid "ELF32 / x86 / Linux shared library"
+msgstr "ELF32 / x86 / разделяемая библиотека Linux"
+
+msgid "ELF32 / ARM32 / Linux shared library"
+msgstr "ELF32 / ARM32 / разделяемая библиотека Linux"
+
+msgid "ELF32 / Thumb / Linux shared library"
+msgstr "ELF32 / Thumb / разделяемая библиотека Linux"
+
+msgid "ELF32 / RISC-V 32 / Linux shared library"
+msgstr "ELF32 / RISC-V 32 / разделяемая библиотека Linux"
+
+msgid "ELF32 / MIPS32 LE / Linux shared library"
+msgstr "ELF32 / MIPS32 LE / разделяемая библиотека Linux"
+
+msgid "ELF32 / MIPS32 BE / Linux shared library"
+msgstr "ELF32 / MIPS32 BE / разделяемая библиотека Linux"
+
+msgid "ELF64 / x86-64 / Linux shared library"
+msgstr "ELF64 / x86-64 / разделяемая библиотека Linux"
+
+msgid "ELF64 / ARM64 / Linux shared library"
+msgstr "ELF64 / ARM64 / разделяемая библиотека Linux"
+
+msgid "ELF64 / RISC-V 64 / Linux shared library"
+msgstr "ELF64 / RISC-V 64 / разделяемая библиотека Linux"
+
+msgid "ELF64 / MIPS64 LE / Linux shared library"
+msgstr "ELF64 / MIPS64 LE / разделяемая библиотека Linux"
+
+msgid "ELF64 / MIPS64 BE / Linux shared library"
+msgstr "ELF64 / MIPS64 BE / разделяемая библиотека Linux"
+
+msgid "Target exited with code"
+msgstr "Программа завершилась с кодом"
+
+msgid "Choose another program to launch."
+msgstr "Выберите другую программу для запуска."
+
+msgid "Symbols loaded"
+msgstr "Символы загружены"
+
+msgid "Symbols unloaded"
+msgstr "Символы выгружены"
+
+msgid "Choose a program to detect debugging options."
+msgstr "Выберите программу для определения доступных параметров отладки."
+
+msgid "Choose a readable regular program file."
+msgstr "Выберите доступный для чтения файл программы."
+
+msgid "The program file is empty or could not be read."
+msgstr "Файл программы пуст или его не удалось прочитать."
+
+msgid "Shortcuts Editor"
+msgstr "Редактор горячих клавиш"
+
+msgid "Filter"
+msgstr "Фильтр"
+
+msgid "Reset All"
+msgstr "Сбросить всё"
+
+msgid "Press the new shortcut"
+msgstr "Нажмите новое сочетание клавиш"
+
+msgid "%s is already used by \"%s\"."
+msgstr "%s уже используется для команды «%s»."
+
+msgid "Press Ctrl, Alt or Meta with a key, or a function key."
+msgstr "Нажмите сочетание с Ctrl, Alt, Meta или функциональную клавишу."
+
+msgid "Choose working directory (Ctrl+Shift+O)"
+msgstr "Выбрать рабочий каталог (Ctrl+Shift+O)"
+
+msgid "Open program (Ctrl+O)"
+msgstr "Открыть программу (Ctrl+O)"
+
+msgid "Unknown executable format"
+msgstr "Неизвестный формат исполняемого файла"
+
+msgid "ELF executable"
+msgstr "Исполняемый файл ELF"
+
+msgid "Universal Mach-O"
+msgstr "Универсальный Mach-O"
+
+msgid "Motorola S-record / choose target CPU"
+msgstr "Motorola S-record / выберите процессор"
+
+msgid "Commodore PRG / MOS 6502 / flat memory"
+msgstr "Commodore PRG / MOS 6502 / плоская память"
+
+msgid "The DOS executable header is incomplete."
+msgstr "Неполный заголовок исполняемого файла DOS."
+
+msgid "The Windows PE header is incomplete."
+msgstr "Неполный заголовок PE для Windows."
+
+msgid "Unsupported PE machine or incompatible optional header."
+msgstr "Архитектура PE не поддерживается или дополнительный заголовок несовместим."
+
+msgid "No usable DOS loader entry point."
+msgstr "Не найдена подходящая точка входа загрузчика DOS."
+
+msgid "The emulator calls the DLL entry point with DLL_PROCESS_ATTACH."
+msgstr "Эмулятор вызывает точку входа DLL с параметром DLL_PROCESS_ATTACH."
+
+msgid "This DLL has no entry point. Open a program that calls its exports to step through them."
+msgstr "У DLL нет точки входа. Для пошаговой отладки откройте программу, вызывающую функции DLL."
+
+msgid "Choose a little-endian x86, ARM32 or ARM64 ELF target."
+msgstr "Выберите ELF для x86, ARM32 или ARM64 с порядком байтов от младшего к старшему."
+
+msgid "ARM64 ELF requires the emulator backend."
+msgstr "Для ELF на ARM64 требуется эмулятор."
+
+msgid "RISC-V emulation is unavailable in this build."
+msgstr "В этой сборке нет эмулятора RISC-V."
+
+msgid "SPU emulation is unavailable in this build."
+msgstr "В этой сборке нет эмулятора SPU."
+
+msgid "IA-64 Windows emulation is unavailable in this build."
+msgstr "В этой сборке нет эмулятора Windows для IA-64."
+
+msgid "Invalid universal table or slice header."
+msgstr "Ошибка в таблице архитектур или в заголовке секции Mach-O."
+
+msgid "Invalid ARM64 load commands or missing executable LC_MAIN / LC_UNIXTHREAD entry."
+msgstr "Неверные команды загрузки ARM64 или нет точки входа LC_MAIN / LC_UNIXTHREAD в исполняемом сегменте."
+
+msgid "Incomplete or oversized Atari ST executable."
+msgstr "Файл Atari ST неполный или слишком большой."
+
+msgid "Incomplete or unsupported Amiga Hunk segments or relocations."
+msgstr "Сегменты или перемещения Amiga Hunk неполны или не поддерживаются."
+
+msgid "Specify a static method in Arguments, e.g. --method=Demo::Main()System.Int32"
+msgstr "Укажите статический метод в поле «Аргументы», например --method=Demo::Main()System.Int32"
+
+msgid "Specify a static method without arguments, e.g. LDemo;->start()V, in Arguments."
+msgstr "В поле «Аргументы» укажите статический метод без параметров, например LDemo;->start()V."
+
+msgid "Expected a Win16 NE executable with a valid code segment and stack."
+msgstr "Нужен файл NE для Win16 с корректным сегментом кода и стеком."
+
+msgid "Expected an OS/2 LX executable with a valid entry page and stack."
+msgstr "Нужен файл LX для OS/2 с корректной страницей точки входа и стеком."
+
+msgid "Low contrast. Text may be hard to read."
+msgstr "Низкая контрастность. Текст может быть трудно прочитать."
+
+msgid "Run Script..."
+msgstr "Запустить скрипт..."
+
+msgid "Run Script"
+msgstr "Запустить скрипт"
+
+msgid "Script"
+msgstr "Скрипт"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Select a script and a program."
+msgstr "Выберите скрипт и программу."
+
+msgid "Script finished"
+msgstr "Скрипт завершён"
+
+msgid "Script failed"
+msgstr "Ошибка скрипта"
+
+msgid "Running script…"
+msgstr "Скрипт выполняется…"
+
+
+msgid "Backend"
+msgstr "Режим"
+
+msgid "Emulator (xxdebug)"
+msgstr "Эмулятор (xxdebug)"
+
+msgid "Emulator (direct)"
+msgstr "Эмулятор (напрямую)"
+
+msgid "Native (Linux)"
+msgstr "Нативная отладка (Linux)"
+
+msgid "Check syntax"
+msgstr "Проверить синтаксис"
+
+msgid "Syntax OK"
+msgstr "Синтаксис верен"
+
+msgid "Save selection"
+msgstr "Сохранить выделение"
+
+msgid "Save output"
+msgstr "Сохранить вывод"
+
+msgid "Auto-scroll"
+msgstr "Автопрокрутка"
+
+msgid "Find in output (Ctrl+F)"
+msgstr "Поиск в выводе (Ctrl+F)"
+
+msgid "Next (F3)"
+msgstr "Далее (F3)"
+
+msgid "Previous match with Shift+F3"
+msgstr "Предыдущее совпадение по Shift+F3"
+
+msgid "Save selection or visible log (Ctrl+S)"
+msgstr "Сохранить выделенный текст или видимый журнал (Ctrl+S)"
+
+msgid "Separate session. Output shows the last 262144 characters."
+msgstr "Отдельный сеанс. Видны последние 262144 символа вывода."

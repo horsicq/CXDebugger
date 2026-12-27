@@ -1,0 +1,1 @@
+static const unsigned char russian_catalog[] = { @cx_ru@ };
