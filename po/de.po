@@ -1,0 +1,2639 @@
+msgid ""
+msgstr "Project-Id-Version: CXDebugger\nPO-Revision-Date: 2026-12-28 01:15+0100\nLast-Translator: CXDebugger contributors\nLanguage-Team: de\nLanguage: de\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "File"
+msgstr "Datei"
+
+msgid "New Debug Project..."
+msgstr "Neues Debug-Projekt..."
+
+msgid "New Debug Project"
+msgstr "Neues Debug-Projekt"
+
+msgid "Open File..."
+msgstr "Datei öffnen..."
+
+msgid "Open File"
+msgstr "Datei öffnen"
+
+msgid "Attach to Process..."
+msgstr "An Prozess anhängen..."
+
+msgid "Attach to Process"
+msgstr "An Prozess anhängen"
+
+msgid "Exit"
+msgstr "Beenden"
+
+msgid "Recent Files"
+msgstr "Zuletzt verwendete Dateien"
+
+msgid "Clear"
+msgstr "Leeren"
+
+msgid "Debug"
+msgstr "Debuggen"
+
+msgid "Run (F5)"
+msgstr "Ausführen (F5)"
+
+msgid "Step (F10)"
+msgstr "Schritt (F10)"
+
+msgid "Pause (F6)"
+msgstr "Pausieren (F6)"
+
+msgid "Breakpoint (F9)"
+msgstr "Haltepunkt (F9)"
+
+msgid "Trace..."
+msgstr "Trace..."
+
+msgid "End Session"
+msgstr "Sitzung beenden"
+
+msgid "View"
+msgstr "Ansicht"
+
+msgid "Code and Registers"
+msgstr "Code und Register"
+
+msgid "Memory and Stack"
+msgstr "Speicher und Stapel"
+
+msgid "Reset Layout"
+msgstr "Layout zurücksetzen"
+
+msgid "Hex: 8 bytes per row"
+msgstr "Hex: 8 Bytes pro Zeile"
+
+msgid "Hex row width"
+msgstr "Hex-Zeilenbreite"
+
+msgid "Hex: 16 bytes per row"
+msgstr "Hex: 16 Bytes pro Zeile"
+
+msgid "Hex: 24 bytes per row"
+msgstr "Hex: 24 Bytes pro Zeile"
+
+msgid "Hex: 32 bytes per row"
+msgstr "Hex: 32 Bytes pro Zeile"
+
+msgid "Hex: 48 bytes per row"
+msgstr "Hex: 48 Bytes pro Zeile"
+
+msgid "Hex: 64 bytes per row"
+msgstr "Hex: 64 Bytes pro Zeile"
+
+msgid "Options"
+msgstr "Einstellungen"
+
+msgid "Colors and fonts..."
+msgstr "Farben und Schriftarten..."
+
+msgid "Preferences..."
+msgstr "Voreinstellungen..."
+
+msgid "Path:"
+msgstr "Pfad:"
+
+msgid "Open..."
+msgstr "Öffnen..."
+
+msgid "Launch"
+msgstr "Starten"
+
+msgid "Attach"
+msgstr "Anhängen"
+
+msgid "Emulator"
+msgstr "Emulator"
+
+msgid "Format:"
+msgstr "Format:"
+
+msgid "Run"
+msgstr "Ausführen"
+
+msgid "Pass"
+msgstr "Weitergeben"
+
+msgid "Step"
+msgstr "Schritt"
+
+msgid "Trace"
+msgstr "Trace"
+
+msgid "Pause"
+msgstr "Pausieren"
+
+msgid "End"
+msgstr "Beenden"
+
+msgid "Registers"
+msgstr "Register"
+
+msgid "Disasm"
+msgstr "Disasm"
+
+msgid "Disassembly"
+msgstr "Disassemblierung"
+
+msgid "Stack"
+msgstr "Stapel"
+
+msgid "BP type:"
+msgstr "BP-Typ:"
+
+msgid "Access:"
+msgstr "Zugriff:"
+
+msgid "Size:"
+msgstr "Größe:"
+
+msgid "Repeat:"
+msgstr "Wiederholen:"
+
+msgid "Count:"
+msgstr "Anzahl:"
+
+msgid "Opcode:"
+msgstr "Opcode:"
+
+msgid "Program output:"
+msgstr "Programmausgabe:"
+
+msgid "Stopped."
+msgstr "Angehalten."
+
+msgid "empty = PC"
+msgstr "leer = PC"
+
+msgid "address required"
+msgstr "Adresse erforderlich"
+
+msgid "Processing debugger command..."
+msgstr "Debugger-Befehl wird verarbeitet..."
+
+msgid "Running. Pause/F6 requests a stop."
+msgstr "Läuft. Pause/F6 fordert einen Stopp an."
+
+msgid "File > Open File to start a debug project; File > Attach to Process for a running target."
+msgstr "Datei > Datei öffnen, um ein Debug-Projekt zu starten; Datei > An Prozess anhängen für ein laufendes Ziel."
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "Interface"
+msgstr "Oberfläche"
+
+msgid "Theme"
+msgstr "Design"
+
+msgid "System"
+msgstr "System"
+
+msgid "Light"
+msgstr "Hell"
+
+msgid "Dark"
+msgstr "Dunkel"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Interface fonts"
+msgstr "Schriften der Oberfläche"
+
+msgid "Controls"
+msgstr "Steuerelemente"
+
+msgid "Tables"
+msgstr "Tabellen"
+
+msgid "Trees"
+msgstr "Bäume"
+
+msgid "Text fields"
+msgstr "Textfelder"
+
+msgid "Disasm, Hex, Stack and Registers have their own font settings."
+msgstr "Disasm, Hex, Stapel und Register haben eigene Schriftarteinstellungen."
+
+msgid "Reset General"
+msgstr "Allgemein zurücksetzen"
+
+msgid "Reset font"
+msgstr "Schriftart zurücksetzen"
+
+msgid "Font"
+msgstr "Schriftart"
+
+msgid "Restore defaults"
+msgstr "Standardwerte wiederherstellen"
+
+msgid "Apply"
+msgstr "Anwenden"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Reset colors"
+msgstr "Farben zurücksetzen"
+
+msgid "Reset color"
+msgstr "Farbe zurücksetzen"
+
+msgid "Remove rule"
+msgstr "Regel entfernen"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Transparent"
+msgstr "Transparent"
+
+msgid "Foreground"
+msgstr "Vordergrund"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Group"
+msgstr "Gruppe"
+
+msgid "Element"
+msgstr "Element"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Highlight disassembly"
+msgstr "Disassemblierung hervorheben"
+
+msgid "Highlight Hex"
+msgstr "Hex hervorheben"
+
+msgid "Highlight Stack"
+msgstr "Stapel hervorheben"
+
+msgid "Highlight Registers"
+msgstr "Register hervorheben"
+
+msgid "Override a single mnemonic"
+msgstr "Einzelnes Mnemonic überschreiben"
+
+msgid "Override a single byte"
+msgstr "Einzelnes Byte überschreiben"
+
+msgid "Override an address or SP offset"
+msgstr "Adresse oder SP-Offset überschreiben"
+
+msgid "Override a single register"
+msgstr "Einzelnes Register überschreiben"
+
+msgid "Program path"
+msgstr "Programmpfad"
+
+msgid "Browse..."
+msgstr "Durchsuchen..."
+
+msgid "Arguments"
+msgstr "Argumente"
+
+msgid "Working directory (empty: current debugger directory)"
+msgstr "Arbeitsverzeichnis (leer: aktuelles Debugger-Verzeichnis)"
+
+msgid "Folder..."
+msgstr "Ordner..."
+
+msgid "Debugger backend"
+msgstr "Debugger-Backend"
+
+msgid "Program format"
+msgstr "Programmformat"
+
+msgid "Initial stop"
+msgstr "Anfänglicher Stopp"
+
+msgid "Default breakpoint type"
+msgstr "Standard-Haltepunkttyp"
+
+msgid "Disassembler (x86 CPU)"
+msgstr "Disassembler (x86-CPU)"
+
+msgid "Assembly syntax (x86)"
+msgstr "Assembler-Syntax (x86)"
+
+msgid "Capture program output"
+msgstr "Programmausgabe erfassen"
+
+msgid "Kill target if tracer exits (PTRACE_O_EXITKILL)"
+msgstr "Ziel beenden, wenn Tracer beendet wird (PTRACE_O_EXITKILL)"
+
+msgid "Start debugging"
+msgstr "Debuggen starten"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "Register"
+msgstr "Register"
+
+msgid "Bytes"
+msgstr "Bytes"
+
+msgid "Instruction"
+msgstr "Anweisung"
+
+msgid "Comment"
+msgstr "Kommentar"
+
+msgid "String"
+msgstr "Zeichenkette"
+
+msgid "Listing"
+msgstr "Listing"
+
+msgid "Instruction bytes"
+msgstr "Anweisungsbytes"
+
+msgid "Current instruction"
+msgstr "Aktuelle Anweisung"
+
+msgid "Position marker"
+msgstr "Positionsmarkierung"
+
+msgid "Selected marker"
+msgstr "Auswahlmarkierung"
+
+msgid "Breakpoint marker"
+msgstr "Haltepunktmarkierung"
+
+msgid "Operands"
+msgstr "Operanden"
+
+msgid "Immediate value"
+msgstr "Direkter Wert"
+
+msgid "Memory offset"
+msgstr "Speicher-Offset"
+
+msgid "Branch target"
+msgstr "Sprungziel"
+
+msgid "References"
+msgstr "Referenzen"
+
+msgid "Instructions"
+msgstr "Anweisungen"
+
+msgid "Other instructions"
+msgstr "Weitere Anweisungen"
+
+msgid "Data transfer"
+msgstr "Datentransfer"
+
+msgid "Arithmetic"
+msgstr "Arithmetik"
+
+msgid "Logic and shifts"
+msgstr "Logik und Verschiebungen"
+
+msgid "Compare and test"
+msgstr "Vergleichen und Testen"
+
+msgid "Prefixes"
+msgstr "Präfixe"
+
+msgid "Conditional jumps"
+msgstr "Bedingte Sprünge"
+
+msgid "Jump"
+msgstr "Sprung"
+
+msgid "Call"
+msgstr "Aufruf"
+
+msgid "Return"
+msgstr "Rücksprung"
+
+msgid "Push"
+msgstr "Push"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "No operation"
+msgstr "Keine Operation"
+
+msgid "Breakpoint"
+msgstr "Haltepunkt"
+
+msgid "System calls"
+msgstr "Systemaufrufe"
+
+msgid "Other registers"
+msgstr "Weitere Register"
+
+msgid "High bytes"
+msgstr "High-Bytes"
+
+msgid "Zero"
+msgstr "Null"
+
+msgid "All bits set"
+msgstr "Alle Bits gesetzt"
+
+msgid "Printable ASCII"
+msgstr "Druckbares ASCII"
+
+msgid "Control bytes"
+msgstr "Steuerbytes"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Printable text"
+msgstr "Druckbarer Text"
+
+msgid "Non-printable"
+msgstr "Nicht druckbar"
+
+msgid "Extended text"
+msgstr "Erweiterter Text"
+
+msgid "Zero value"
+msgstr "Nullwert"
+
+msgid "Stack pointer"
+msgstr "Stapelzeiger"
+
+msgid "Changes"
+msgstr "Änderungen"
+
+msgid "Changed value"
+msgstr "Geänderter Wert"
+
+msgid "Change marker"
+msgstr "Änderungsmarkierung"
+
+msgid "SP offset"
+msgstr "SP-Offset"
+
+msgid "String preview"
+msgstr "Zeichenkettenvorschau"
+
+msgid "Names"
+msgstr "Namen"
+
+msgid "General registers"
+msgstr "Allgemeine Register"
+
+msgid "Instruction pointer"
+msgstr "Anweisungszeiger"
+
+msgid "Stack and frame"
+msgstr "Stapel und Rahmen"
+
+msgid "Segments"
+msgstr "Segmente"
+
+msgid "Flags"
+msgstr "Flags"
+
+msgid "Values"
+msgstr "Werte"
+
+msgid "Copy address"
+msgstr "Adresse kopieren"
+
+msgid "Copy value"
+msgstr "Wert kopieren"
+
+msgid "Copy all registers"
+msgstr "Alle Register kopieren"
+
+msgid "Follow in Hex"
+msgstr "In Hex folgen"
+
+msgid "Follow in Disasm"
+msgstr "In Disasm folgen"
+
+msgid "_Cancel"
+msgstr "_Abbrechen"
+
+msgid "_Open"
+msgstr "_Öffnen"
+
+msgid "_Select"
+msgstr "_Auswählen"
+
+msgid "Select Folder"
+msgstr "Ordner auswählen"
+
+msgid "Software"
+msgstr "Software"
+
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "Hidden"
+msgstr "Versteckt"
+
+msgid "Always"
+msgstr "Immer"
+
+msgid "One-shot"
+msgstr "Einmalig"
+
+msgid "Count"
+msgstr "Anzahl"
+
+msgid "Read"
+msgstr "Lesen"
+
+msgid "Write"
+msgstr "Schreiben"
+
+msgid "Read-write"
+msgstr "Lesen/Schreiben"
+
+msgid "Execute"
+msgstr "Ausführen"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Offset"
+msgstr "Offset"
+
+msgid "Symbols"
+msgstr "Symbole"
+
+msgid "Reset settings on all pages"
+msgstr "Einstellungen auf allen Seiten zurücksetzen"
+
+msgid "Shortcuts"
+msgstr "Tastenkürzel"
+
+msgid "Shortcut"
+msgstr "Tastenkürzel"
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Search actions or shortcuts"
+msgstr "Aktionen oder Tastenkürzel suchen"
+
+msgid "Press a key combination"
+msgstr "Tastenkombination drücken"
+
+msgid "Reset shortcut"
+msgstr "Tastenkürzel zurücksetzen"
+
+msgid "Reset shortcuts"
+msgstr "Alle Tastenkürzel zurücksetzen"
+
+msgid "Could not save shortcuts."
+msgstr "Tastenkürzel konnten nicht gespeichert werden."
+
+msgid "Fix the syntax in shortcuts.ini before saving."
+msgstr "Korrigieren Sie die Syntax in shortcuts.ini vor dem Speichern."
+
+msgid "Already assigned to"
+msgstr "Bereits zugewiesen an"
+
+msgid "Use a function key or a combination with Ctrl, Alt or Meta."
+msgstr "Verwenden Sie eine Funktionstaste oder eine Kombination mit Ctrl, Alt oder Meta."
+
+msgid "Clear recent files"
+msgstr "Zuletzt verwendete Dateien löschen"
+
+msgid "Running."
+msgstr "Läuft."
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Go to address..."
+msgstr "Zu Adresse gehen..."
+
+msgid "Find register..."
+msgstr "Register suchen..."
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Go to PC"
+msgstr "Zu PC gehen"
+
+msgid "Go to FP"
+msgstr "Zu FP gehen"
+
+msgid "Go to SP"
+msgstr "Zu SP gehen"
+
+msgid "Toggle breakpoint"
+msgstr "Haltepunkt umschalten"
+
+msgid "Follow in Stack"
+msgstr "In Stapel folgen"
+
+msgid "Show stack slot in Hex"
+msgstr "Stapelplatz in Hex anzeigen"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Copy line"
+msgstr "Zeile kopieren"
+
+msgid "Copy bytes"
+msgstr "Bytes kopieren"
+
+msgid "Copy instruction"
+msgstr "Anweisung kopieren"
+
+msgid "Copy comment"
+msgstr "Kommentar kopieren"
+
+msgid "Copy register"
+msgstr "Register kopieren"
+
+msgid "Copy string"
+msgstr "Zeichenkette kopieren"
+
+msgid "Dump to file"
+msgstr "In Datei ausgeben"
+
+msgid "Go to beginning"
+msgstr "Zum Anfang gehen"
+
+msgid "Go to end"
+msgstr "Zum Ende gehen"
+
+msgid "Go to selection start"
+msgstr "Zum Auswahlbeginn gehen"
+
+msgid "Go to selection end"
+msgstr "Zum Auswahlende gehen"
+
+msgid "Select all"
+msgstr "Alles auswählen"
+
+msgid "Select row"
+msgstr "Zeile auswählen"
+
+msgid "Clear selection"
+msgstr "Auswahl aufheben"
+
+msgid "Copy as hex"
+msgstr "Als Hex kopieren"
+
+msgid "Copy as text"
+msgstr "Als Text kopieren"
+
+msgid "Copy as C array"
+msgstr "Als C-Array kopieren"
+
+msgid "Copy offset"
+msgstr "Offset kopieren"
+
+msgid "Copy selection"
+msgstr "Auswahl kopieren"
+
+msgid "Context menu"
+msgstr "Kontextmenü"
+
+msgid "Double-click an action and press the new keys. Delete clears the shortcut."
+msgstr "Doppelklicken Sie auf eine Aktion und drücken Sie die neuen Tasten. Entf löscht das Tastenkürzel."
+
+msgid "Debugger"
+msgstr "Debugger"
+
+msgid "Native debugger"
+msgstr "Nativer Debugger"
+
+msgid "Program Entry Point"
+msgstr "Programmeinstiegspunkt"
+
+msgid "None (run immediately)"
+msgstr "Keine (sofort ausführen)"
+
+msgid "Process creation (loader)"
+msgstr "Prozesserstellung (Loader)"
+
+msgid "Program folder"
+msgstr "Programmordner"
+
+msgid "Debugger working directory"
+msgstr "Debugger-Arbeitsverzeichnis"
+
+msgid "Custom folder"
+msgstr "Benutzerdefinierter Ordner"
+
+msgid "Working directory"
+msgstr "Arbeitsverzeichnis"
+
+msgid "Auto (host CPU)"
+msgstr "Auto (Host-CPU)"
+
+msgid "New debug projects"
+msgstr "Neue Debug-Projekte"
+
+msgid "Execution"
+msgstr "Ausführung"
+
+msgid "Native Linux launches"
+msgstr "Native Linux-Starts"
+
+msgid "Optional arguments for the project dialog"
+msgstr "Optionale Argumente für den Projektdialog"
+
+msgid "Always enabled for thread and exec events: PTRACE_O_TRACECLONE, PTRACE_O_TRACEEXEC"
+msgstr "Für Thread- und Exec-Ereignisse immer aktiviert: PTRACE_O_TRACECLONE, PTRACE_O_TRACEEXEC"
+
+msgid "Reset Debugger"
+msgstr "Debugger zurücksetzen"
+
+msgid "Choose an existing absolute folder."
+msgstr "Wählen Sie einen vorhandenen absoluten Ordner aus."
+
+msgid "Check argument length and quoting."
+msgstr "Prüfen Sie Argumentlänge und Anführungszeichen."
+
+msgid "Could not save debugger defaults."
+msgstr "Debugger-Standardwerte konnten nicht gespeichert werden."
+
+msgid "Signals"
+msgstr "Signale"
+
+msgid "Stop"
+msgstr "Anhalten"
+
+msgid "Pass to program"
+msgstr "An Programm weiterleiten"
+
+msgid "Ignore"
+msgstr "Ignorieren"
+
+msgid "Reset signals"
+msgstr "Signale zurücksetzen"
+
+msgid "Cannot be intercepted"
+msgstr "Kann nicht abgefangen werden"
+
+msgid "Real-time signal"
+msgstr "Echtzeitsignal"
+
+msgid "Reserved by libc"
+msgstr "Von libc reserviert"
+
+msgid "Filter by signal name, number or description"
+msgstr "Nach Signalname, Nummer oder Beschreibung filtern"
+
+msgid "Native Linux execution only. Step and Trace stop on signals."
+msgstr "Nur native Linux-Ausführung. Schritt und Trace halten bei Signalen an."
+
+msgid "Hangup"
+msgstr "Auflegen"
+
+msgid "Interrupt"
+msgstr "Unterbrechung"
+
+msgid "Quit"
+msgstr "Beenden"
+
+msgid "Illegal instruction"
+msgstr "Ungültiger Befehl"
+
+msgid "Trace/breakpoint trap"
+msgstr "Trace-/Haltepunkt-Trap"
+
+msgid "Aborted"
+msgstr "Abgebrochen"
+
+msgid "Bus error"
+msgstr "Bus-Fehler"
+
+msgid "Floating point exception"
+msgstr "Gleitkomma-Ausnahme"
+
+msgid "Killed"
+msgstr "Getötet"
+
+msgid "User defined signal 1"
+msgstr "Benutzerdefiniertes Signal 1"
+
+msgid "Segmentation fault"
+msgstr "Speicherzugriffsfehler"
+
+msgid "User defined signal 2"
+msgstr "Benutzerdefiniertes Signal 2"
+
+msgid "Broken pipe"
+msgstr "Unterbrochene Pipe"
+
+msgid "Alarm clock"
+msgstr "Wecker"
+
+msgid "Terminated"
+msgstr "Beendet"
+
+msgid "Stack fault"
+msgstr "Stapelfehler"
+
+msgid "Child exited"
+msgstr "Kindprozess beendet"
+
+msgid "Continued"
+msgstr "Fortgesetzt"
+
+msgid "Stopped (signal)"
+msgstr "Angehalten (Signal)"
+
+msgid "Stopped"
+msgstr "Angehalten"
+
+msgid "Stopped (tty input)"
+msgstr "Angehalten (TTY-Eingabe)"
+
+msgid "Stopped (tty output)"
+msgstr "Angehalten (TTY-Ausgabe)"
+
+msgid "Urgent I/O condition"
+msgstr "Dringende E/A-Bedingung"
+
+msgid "CPU time limit exceeded"
+msgstr "CPU-Zeitlimit überschritten"
+
+msgid "File size limit exceeded"
+msgstr "Dateigrößenlimit überschritten"
+
+msgid "Virtual timer expired"
+msgstr "Virtueller Timer abgelaufen"
+
+msgid "Profiling timer expired"
+msgstr "Profiling-Timer abgelaufen"
+
+msgid "Window changed"
+msgstr "Fenster geändert"
+
+msgid "I/O possible"
+msgstr "E/A möglich"
+
+msgid "Power failure"
+msgstr "Stromausfall"
+
+msgid "Bad system call"
+msgstr "Ungültiger Systemaufruf"
+
+msgid "Events"
+msgstr "Ereignisse"
+
+msgid "Stop execution on selected Linux events"
+msgstr "Ausführung bei ausgewählten Linux-Ereignissen anhalten"
+
+msgid "Threads"
+msgstr "Threads"
+
+msgid "Current Module Symbols"
+msgstr "Aktuelle Modul-Symbole"
+
+msgid "Modules"
+msgstr "Module"
+
+msgid "Processes"
+msgstr "Prozesse"
+
+msgid "Thread created"
+msgstr "Thread erstellt"
+
+msgid "Thread exited"
+msgstr "Thread beendet"
+
+msgid "Module loaded"
+msgstr "Modul geladen"
+
+msgid "Module unloaded"
+msgstr "Modul entladen"
+
+msgid "Child process created (fork)"
+msgstr "Kindprozess erstellt (fork)"
+
+msgid "Program image replaced (exec)"
+msgstr "Programmabbild ersetzt (exec)"
+
+msgid "After fork, the debugger stays with the parent process."
+msgstr "Nach fork bleibt der Debugger beim Elternprozess."
+
+msgid "Module tracking can slow execution. Changes take effect on resume."
+msgstr "Modulverfolgung kann die Ausführung verlangsamen. Änderungen werden beim Fortsetzen wirksam."
+
+msgid "Reset events"
+msgstr "Ereignisse zurücksetzen"
+
+msgid "Breakpoints"
+msgstr "Haltepunkte"
+
+msgid "New breakpoints"
+msgstr "Neue Haltepunkte"
+
+msgid "Hit policy"
+msgstr "Trefferrichtlinie"
+
+msgid "Hit count"
+msgstr "Trefferanzahl"
+
+msgid "Software breakpoints"
+msgstr "Software-Haltepunkte"
+
+msgid "Instruction (x86)"
+msgstr "Befehl (x86)"
+
+msgid "Hardware breakpoints"
+msgstr "Hardware-Haltepunkte"
+
+msgid "Access"
+msgstr "Zugriff"
+
+msgid "Data size (bytes)"
+msgstr "Datengröße (Bytes)"
+
+msgid "Only supported settings are used. Existing breakpoints stay unchanged."
+msgstr "Es werden nur unterstützte Einstellungen verwendet. Bestehende Haltepunkte bleiben unverändert."
+
+msgid "Reset breakpoints"
+msgstr "Haltepunkte zurücksetzen"
+
+msgid "Breakpoint count must be a positive decimal number."
+msgstr "Die Haltepunktanzahl muss eine positive Dezimalzahl sein."
+
+msgid "Index and address"
+msgstr "Index und Adresse"
+
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+msgid "Invalid record format"
+msgstr "Ungültiges Datensatzformat"
+
+msgid "Trace Output File"
+msgstr "Trace-Ausgabedatei"
+
+msgid "Select"
+msgstr "Auswählen"
+
+msgid "Enter an instruction limit from 1 to 18446744073709551615."
+msgstr "Geben Sie ein Befehlslimit von 1 bis 18446744073709551615 ein."
+
+msgid "Choose a file in an existing folder."
+msgstr "Wählen Sie eine Datei in einem vorhandenen Ordner."
+
+msgid "Check the record format, register names and percent signs."
+msgstr "Prüfen Sie das Datensatzformat, die Registernamen und die Prozentzeichen."
+
+msgid "Instruction tracing"
+msgstr "Befehls-Trace"
+
+msgid "Instruction limit"
+msgstr "Befehlslimit"
+
+msgid "Write to file"
+msgstr "In Datei schreiben"
+
+msgid "Output file"
+msgstr "Ausgabedatei"
+
+msgid "Relative paths use the debugger working directory. Existing files are preserved."
+msgstr "Relative Pfade verwenden das Arbeitsverzeichnis des Debuggers. Vorhandene Dateien bleiben erhalten."
+
+msgid "Log format"
+msgstr "Protokollformat"
+
+msgid "Record template"
+msgstr "Datensatzvorlage"
+
+msgid "%INDEX%  Instruction number     %PC%  Address     %RAX%  Register     %%  Percent"
+msgstr "%INDEX%  Befehlsnummer     %PC%  Adresse     %RAX%  Register     %%  Prozent"
+
+msgid "Sample record"
+msgstr "Beispieldatensatz"
+
+msgid "Reset trace"
+msgstr "Trace zurücksetzen"
+
+msgid "Automatically load symbols for native ELF programs"
+msgstr "Symbole für native ELF-Programme automatisch laden"
+
+msgid "Read ELF symbol tables (.symtab and .dynsym)"
+msgstr "ELF-Symboltabellen (.symtab und .dynsym) lesen"
+
+msgid "Read DWARF debug information"
+msgstr "DWARF-Debuginformationen lesen"
+
+msgid "Show source file and line in Disasm"
+msgstr "Quelldatei und Zeile in Disasm anzeigen"
+
+msgid "Show offsets from symbol addresses"
+msgstr "Offsets zu Symboladressen anzeigen"
+
+msgid "Demangle C++ names"
+msgstr "C++-Namen demangeln"
+
+msgid "Debug information folder"
+msgstr "Ordner für Debuginformationen"
+
+msgid "Use up to 64 absolute paths, one per line (8191 bytes total)."
+msgstr "Verwenden Sie bis zu 64 absolute Pfade, einen pro Zeile (insgesamt 8191 Bytes)."
+
+msgid "Debug information search paths"
+msgstr "Suchpfade für Debuginformationen"
+
+msgid "One folder per line. Files named by .gnu_debuglink are also searched beside the ELF and in .debug."
+msgstr "Ein Ordner pro Zeile. Dateien, die in .gnu_debuglink genannt sind, werden auch neben der ELF-Datei und in .debug gesucht."
+
+msgid "Add folder..."
+msgstr "Ordner hinzufügen..."
+
+msgid "Clear paths"
+msgstr "Pfade löschen"
+
+msgid "Reset symbols"
+msgstr "Symbole zurücksetzen"
+
+msgid "Reload symbols for the stopped program on Apply or OK"
+msgstr "Symbole für das angehaltene Programm bei Übernehmen oder OK neu laden"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Module"
+msgstr "Modul"
+
+msgid "Base address"
+msgstr "Basisadresse"
+
+msgid "Size"
+msgstr "Größe"
+
+msgid "Path"
+msgstr "Pfad"
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "On demand"
+msgstr "Bei Bedarf"
+
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
+
+msgid "Loaded (ELF + DWARF)"
+msgstr "Geladen (ELF + DWARF)"
+
+msgid "Loaded (DWARF)"
+msgstr "Geladen (DWARF)"
+
+msgid "Loaded (ELF)"
+msgstr "Geladen (ELF)"
+
+msgid "Running — showing last stop"
+msgstr "Wird ausgeführt — letzter Stopp wird angezeigt"
+
+msgid "No native Linux modules"
+msgstr "Keine nativen Linux-Module"
+
+msgid "File-backed address spans (hex)"
+msgstr "Dateigebundene Adressbereiche (Hex)"
+
+msgid "Filter by module name or path"
+msgstr "Nach Modulname oder Pfad filtern"
+
+msgid "Copy path"
+msgstr "Pfad kopieren"
+
+msgid "Load symbols"
+msgstr "Symbole laden"
+
+msgid "Unload symbols"
+msgstr "Symbole entladen"
+
+msgid "Unloaded"
+msgstr "Entladen"
+
+msgid "Symbols..."
+msgstr "Symbole..."
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Function"
+msgstr "Funktion"
+
+msgid "Data"
+msgstr "Daten"
+
+msgid "Constant"
+msgstr "Konstante"
+
+msgid "Thunk"
+msgstr "Thunk"
+
+msgid "Label"
+msgstr "Marke"
+
+msgid "Export"
+msgstr "Export"
+
+msgid "Public"
+msgstr "Öffentlich"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Total"
+msgstr "Gesamt"
+
+msgid " (incomplete)"
+msgstr " (unvollständig)"
+
+msgid "Previous"
+msgstr "Vorherige"
+
+msgid "Next"
+msgstr "Nächste"
+
+msgid "Search by name, address or type"
+msgstr "Nach Name, Adresse oder Typ suchen"
+
+msgid "Set breakpoint"
+msgstr "Haltepunkt setzen"
+
+msgid "Remove breakpoint"
+msgstr "Haltepunkt entfernen"
+
+msgid "Copy name"
+msgstr "Namen kopieren"
+
+msgid "State"
+msgstr "Status"
+
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgid "Symbol"
+msgstr "Symbol"
+
+msgid "Enable"
+msgstr "Aktivieren"
+
+msgid "Disable"
+msgstr "Deaktivieren"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "No breakpoints"
+msgstr "Keine Haltepunkte"
+
+msgid "Policy"
+msgstr "Richtlinie"
+
+msgid "Hits"
+msgstr "Treffer"
+
+msgid "Edit breakpoint"
+msgstr "Haltepunkt bearbeiten"
+
+msgid "Edit breakpoint..."
+msgstr "Haltepunkt bearbeiten..."
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Copy symbol name"
+msgstr "Symbolnamen kopieren"
+
+msgid "Enter a hexadecimal address."
+msgstr "Geben Sie eine hexadezimale Adresse ein."
+
+msgid "Align the address to the selected size."
+msgstr "Richten Sie die Adresse an der ausgewählten Größe aus."
+
+msgid "Count must exceed the current hit count."
+msgstr "Die Anzahl muss die aktuelle Trefferanzahl überschreiten."
+
+msgid "Cannot submit breakpoint changes."
+msgstr "Haltepunktänderungen können nicht übermittelt werden."
+
+msgid "Condition"
+msgstr "Bedingung"
+
+msgid "Invalid condition at position"
+msgstr "Ungültige Bedingung an Position"
+
+msgid "Empty matches every hit"
+msgstr "Leer trifft bei jedem Treffer zu"
+
+msgid "Log message"
+msgstr "Protokollmeldung"
+
+msgid "Invalid log message at position"
+msgstr "Ungültige Protokollmeldung an Position"
+
+msgid "Enter a message to log and continue without stopping."
+msgstr "Geben Sie eine Meldung ein, die protokolliert wird, und fahren Sie ohne Anhalten fort."
+
+msgid "Example: edi == 3 && dword[rsi] == 3\nMemory: byte, word, dword, qword or [address]"
+msgstr "Beispiel: edi == 3 && dword[rsi] == 3\nSpeicher: byte, word, dword, qword oder [address]"
+
+msgid "Log"
+msgstr "Protokoll"
+
+msgid "Visible rows"
+msgstr "Sichtbare Zeilen"
+
+msgid "Logpoint"
+msgstr "Protokollpunkt"
+
+msgid "Event"
+msgstr "Ereignis"
+
+msgid "Could not clear log"
+msgstr "Protokoll konnte nicht geleert werden"
+
+msgid "Could not save log"
+msgstr "Protokoll konnte nicht gespeichert werden"
+
+msgid "Log saved"
+msgstr "Protokoll gespeichert"
+
+msgid "Save log"
+msgstr "Protokoll speichern"
+
+msgid "Search messages (Ctrl+F)"
+msgstr "Meldungen suchen (Strg+F)"
+
+msgid "All sources"
+msgstr "Alle Quellen"
+
+msgid "Logpoints"
+msgstr "Protokollpunkte"
+
+msgid "Save..."
+msgstr "Speichern..."
+
+msgid "Copy selected rows or all visible rows"
+msgstr "Ausgewählte oder alle sichtbaren Zeilen kopieren"
+
+msgid "Save visible rows (Ctrl+S)"
+msgstr "Sichtbare Zeilen speichern (Strg+S)"
+
+msgid "Source"
+msgstr "Quelle"
+
+msgid "Message"
+msgstr "Meldung"
+
+msgid "Copy message"
+msgstr "Meldung kopieren"
+
+msgid "Enable breakpoint"
+msgstr "Haltepunkt aktivieren"
+
+msgid "Disable breakpoint"
+msgstr "Haltepunkt deaktivieren"
+
+msgid "Set conditional breakpoint..."
+msgstr "Bedingten Haltepunkt setzen..."
+
+msgid "Set logpoint..."
+msgstr "Protokollpunkt setzen..."
+
+msgid "New conditional breakpoint"
+msgstr "Neuer bedingter Haltepunkt"
+
+msgid "New logpoint"
+msgstr "Neuer Logpunkt"
+
+msgid "Enter a condition."
+msgstr "Geben Sie eine Bedingung ein."
+
+msgid "Enter a log message."
+msgstr "Geben Sie eine Lognachricht ein."
+
+msgid "A breakpoint already exists at this address."
+msgstr "An dieser Adresse existiert bereits ein Haltepunkt."
+
+msgid "Set hardware watchpoint"
+msgstr "Hardware-Überwachungspunkt setzen"
+
+msgid "Remove hardware watchpoint"
+msgstr "Hardware-Überwachungspunkt entfernen"
+
+msgid "1 byte"
+msgstr "1 Byte"
+
+msgid "2 bytes"
+msgstr "2 Bytes"
+
+msgid "4 bytes"
+msgstr "4 Bytes"
+
+msgid "8 bytes"
+msgstr "8 Bytes"
+
+msgid "This target does not support this access mode."
+msgstr "Dieses Ziel unterstützt diesen Zugriffsmodus nicht."
+
+msgid "Edit hardware watchpoint..."
+msgstr "Hardware-Überwachungspunkt bearbeiten..."
+
+msgid "Enable hardware watchpoint"
+msgstr "Hardware-Überwachungspunkt aktivieren"
+
+msgid "Disable hardware watchpoint"
+msgstr "Hardware-Überwachungspunkt deaktivieren"
+
+msgid "Set conditional hardware watchpoint..."
+msgstr "Bedingten Hardware-Überwachungspunkt setzen..."
+
+msgid "Set hardware logpoint..."
+msgstr "Hardware-Logpunkt setzen..."
+
+msgid "Run to Cursor"
+msgstr "Bis Cursor ausführen"
+
+msgid "Run to Cursor (F4)"
+msgstr "Bis Cursor ausführen (F4)"
+
+msgid "Step Over"
+msgstr "Prozedurschritt"
+
+msgid "Step Over (F8)"
+msgstr "Prozedurschritt (F8)"
+
+msgid "Step Out"
+msgstr "Bis zum Rücksprung"
+
+msgid "Call Stack"
+msgstr "Aufrufstapel"
+
+msgid "Select thread"
+msgstr "Thread auswählen"
+
+msgid "Copy TID"
+msgstr "TID kopieren"
+
+msgid "Copy row"
+msgstr "Zeile kopieren"
+
+msgid "Copy visible rows"
+msgstr "Sichtbare Zeilen kopieren"
+
+msgid "No active debug session."
+msgstr "Keine aktive Debug-Sitzung."
+
+msgid "Pause the target to inspect its context."
+msgstr "Halten Sie das Ziel an, um seinen Kontext zu untersuchen."
+
+msgid "Selected / event"
+msgstr "Ausgewählt / Ereignis"
+
+msgid "Selected"
+msgstr "Ausgewählt"
+
+msgid "Event thread"
+msgstr "Ereignis-Thread"
+
+msgid "Paused"
+msgstr "Angehalten"
+
+msgid "Frame pointers"
+msgstr "Frame-Pointer"
+
+msgid "Filter rows (Ctrl+F)"
+msgstr "Zeilen filtern (Strg+F)"
+
+msgid "Symbol / source"
+msgstr "Symbol / Quelle"
+
+msgid "No established frame at this instruction."
+msgstr "Kein etablierter Frame an dieser Anweisung."
+
+msgid "Frame pointer outside the readable stack."
+msgstr "Frame-Pointer außerhalb des lesbaren Stapels."
+
+msgid "Unverified return address."
+msgstr "Unbestätigte Rücksprungadresse."
+
+msgid "Frame limit reached."
+msgstr "Frame-Limit erreicht."
+
+msgid "End of frame pointer chain."
+msgstr "Ende der Frame-Pointer-Kette."
+
+msgid "Frame walking requires native Linux x86 or x86-64."
+msgstr "Frame-Walking erfordert natives Linux x86 oder x86-64."
+
+msgid "Cannot read the process memory map."
+msgstr "Die Prozess-Speicherkarte kann nicht gelesen werden."
+
+msgid "Forward"
+msgstr "Vorwärts"
+
+msgid "No earlier address in this pane."
+msgstr "Keine frühere Adresse in diesem Bereich."
+
+msgid "No later address in this pane."
+msgstr "Keine spätere Adresse in diesem Bereich."
+
+msgid "Pin Hex address"
+msgstr "Hex-Adresse anheften"
+
+msgid "Unpin Hex address"
+msgstr "Hex-Adresse lösen"
+
+msgid "Hex pinned"
+msgstr "Hex angeheftet"
+
+msgid "Copy qualified name"
+msgstr "Qualifizierten Namen kopieren"
+
+msgid "Copy module + offset"
+msgstr "Modul + Offset kopieren"
+
+msgid "No module contains this address."
+msgstr "Kein Modul enthält diese Adresse."
+
+msgid "No unwind information for the next frame."
+msgstr "Keine Unwind-Informationen für den nächsten Frame."
+
+msgid "End of call stack."
+msgstr "Ende des Aufrufstapels."
+
+msgid "Cannot recover the next frame safely."
+msgstr "Der nächste Frame kann nicht sicher wiederhergestellt werden."
+
+msgid "Ambiguous frame pointer."
+msgstr "Mehrdeutiger Frame-Pointer."
+
+msgid "process-created"
+msgstr "Prozess gestartet"
+
+msgid "process-exited"
+msgstr "Prozess beendet"
+
+msgid "thread-created"
+msgstr "Thread gestartet"
+
+msgid "thread-exited"
+msgstr "Thread beendet"
+
+msgid "module-loaded"
+msgstr "Modul geladen"
+
+msgid "module-unloaded"
+msgstr "Modul entladen"
+
+msgid "entry-point"
+msgstr "Einstiegspunkt"
+
+msgid "breakpoint"
+msgstr "Haltepunkt"
+
+msgid "breakpoint (no ID)"
+msgstr "Haltepunkt (ohne ID)"
+
+msgid "single-step"
+msgstr "Einzelschritt"
+
+msgid "watchpoint"
+msgstr "Überwachungspunkt"
+
+msgid "exception"
+msgstr "Ausnahme"
+
+msgid "output"
+msgstr "Ausgabe"
+
+msgid "break-in"
+msgstr "Unterbrechung"
+
+msgid "fork"
+msgstr "fork"
+
+msgid "input-required"
+msgstr "Eingabe erforderlich"
+
+msgid "none"
+msgstr "kein Ereignis"
+
+msgid "The stopped context changed. Select the instruction again."
+msgstr "Der angehaltene Kontext hat sich geändert. Wählen Sie die Anweisung erneut aus."
+
+msgid "Select a decoded instruction in Disassembly."
+msgstr "Wählen Sie eine dekodierte Anweisung in Disasm aus."
+
+msgid "Already at the selected instruction."
+msgstr "Bereits an der ausgewählten Anweisung."
+
+msgid "Step Over requires an x86 or x86-64 target."
+msgstr "Prozedurschritt erfordert ein x86- oder x86-64-Ziel."
+
+msgid "Cannot determine a safe return address. Use Step."
+msgstr "Sichere Rücksprungadresse kann nicht ermittelt werden. Verwenden Sie Schritt."
+
+msgid "Cannot inspect the current thread."
+msgstr "Der aktuelle Thread kann nicht untersucht werden."
+
+msgid "Stopped after 100000 instructions before reaching the destination."
+msgstr "Nach 100000 Anweisungen angehalten, bevor das Ziel erreicht wurde."
+
+msgid "The selected thread is no longer available."
+msgstr "Der ausgewählte Thread ist nicht mehr verfügbar."
+
+msgid "Target state changed. Select the address again."
+msgstr "Zielzustand geändert. Wählen Sie die Adresse erneut aus."
+
+msgid "Select an instruction in Disassembly."
+msgstr "Wählen Sie eine Anweisung in Disasm aus."
+
+msgid "Pause execution before sending another command."
+msgstr "Halten Sie die Ausführung an, bevor Sie einen weiteren Befehl senden."
+
+msgid "Step Into"
+msgstr "Einzelschritt"
+
+msgid "Step Into (F10)"
+msgstr "Einzelschritt (F10)"
+
+msgid "Exiting / event"
+msgstr "Beenden / Ereignis"
+
+msgid "Memory"
+msgstr "Speicher"
+
+msgid "Native Linux · Trace and Memory"
+msgstr "Natives Linux · Trace und Speicher"
+
+msgid "Memory access"
+msgstr "Speicherzugriff"
+
+msgid "Memory size (bytes)"
+msgstr "Speichergröße (Bytes)"
+
+msgid "Enable the ELF helper in Debugger for one writable data page. Registered pages also support mprotect. Other addresses and Trace use single stepping."
+msgstr "Aktivieren Sie den ELF-Helper im Debugger für eine beschreibbare Datenseite. Registrierte Seiten unterstützen auch mprotect. Andere Adressen und Trace verwenden Einzelschritte."
+
+msgid "Use mprotect for ELF data, heap and stack"
+msgstr "mprotect für ELF-Daten, Heap und Stapel verwenden"
+
+msgid "Monitor up to 64 private writable pages in a dynamic Linux ELF. Adds a helper thread."
+msgstr "Bis zu 64 private beschreibbare Seiten in einem dynamischen Linux-ELF überwachen. Fügt einen Helper-Thread hinzu."
+
+msgid "Memory: mprotect"
+msgstr "Speicher: mprotect"
+
+msgid "Memory: single-step"
+msgstr "Speicher: Einzelschritt"
+
+msgid "Memory Map"
+msgstr "Speicherkarte"
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Base"
+msgstr "Basis"
+
+msgid "End (exclusive)"
+msgstr "Ende (exklusiv)"
+
+msgid "Permissions"
+msgstr "Berechtigungen"
+
+msgid "File offset"
+msgstr "Datei-Offset"
+
+msgid "Filter by path, permissions or address (0x…)"
+msgstr "Nach Pfad, Berechtigungen oder Adresse filtern (0x…)"
+
+msgid "Pause a native Linux process to inspect its mappings."
+msgstr "Halten Sie einen nativen Linux-Prozess an, um seine Zuordnungen zu untersuchen."
+
+msgid "Cannot read process mappings."
+msgstr "Prozesszuordnungen können nicht gelesen werden."
+
+msgid "Display as"
+msgstr "Anzeigen als"
+
+msgid "Copy as"
+msgstr "Kopieren als"
+
+msgid "Hexadecimal"
+msgstr "Hexadezimal"
+
+msgid "Signed decimal"
+msgstr "Vorzeichenbehaftet dezimal"
+
+msgid "Unsigned decimal"
+msgstr "Vorzeichenlos dezimal"
+
+msgid "Binary"
+msgstr "Binär"
+
+msgid "Edit value..."
+msgstr "Wert bearbeiten..."
+
+msgid "Edit value"
+msgstr "Wert bearbeiten"
+
+msgid "Increment"
+msgstr "Erhöhen"
+
+msgid "Decrement"
+msgstr "Verringern"
+
+msgid "Decimal or hexadecimal with 0x prefix"
+msgstr "Dezimal oder hexadezimal mit Präfix 0x"
+
+msgid "Register unavailable or changed. Refresh and retry."
+msgstr "Register nicht verfügbar oder geändert. Aktualisieren Sie und versuchen Sie es erneut."
+
+msgid "Cannot verify register change."
+msgstr "Registeränderung kann nicht überprüft werden."
+
+msgid "Stack word unavailable or not writable."
+msgstr "Stapelwort nicht verfügbar oder nicht beschreibbar."
+
+msgid "Stack word changed. Refresh and retry."
+msgstr "Stapelwort geändert. Aktualisieren Sie und versuchen Sie es erneut."
+
+msgid "Stack edit failed. Original value intact."
+msgstr "Stapelbearbeitung fehlgeschlagen. Ursprünglicher Wert unverändert."
+
+msgid "Stack edit failed. Cannot verify original value."
+msgstr "Stapelbearbeitung fehlgeschlagen. Ursprünglicher Wert kann nicht überprüft werden."
+
+msgid "Target unavailable or changed. Refresh and retry."
+msgstr "Ziel nicht verfügbar oder geändert. Aktualisieren Sie und versuchen Sie es erneut."
+
+msgid "Follow operand"
+msgstr "Operand folgen"
+
+msgid "Copy operand address"
+msgstr "Operandenadresse kopieren"
+
+msgid "Changed byte"
+msgstr "Geändertes Byte"
+
+msgid "Next changed byte"
+msgstr "Nächstes geändertes Byte"
+
+msgid "Previous changed byte"
+msgstr "Vorheriges geändertes Byte"
+
+msgid "Copy changes"
+msgstr "Änderungen kopieren"
+
+msgid "Patch lost"
+msgstr "Patch verloren"
+
+msgid "Process Properties"
+msgstr "Prozesseigenschaften"
+
+msgid "Process"
+msgstr "Prozess"
+
+msgid "Thread"
+msgstr "Thread"
+
+msgid "Property"
+msgstr "Eigenschaft"
+
+msgid "Filter by property or value"
+msgstr "Nach Eigenschaft oder Wert filtern"
+
+msgid "Pause a native Linux process to inspect its properties."
+msgstr "Halten Sie einen nativen Linux-Prozess an, um seine Eigenschaften zu untersuchen."
+
+msgid "Cannot read process properties."
+msgstr "Prozesseigenschaften können nicht gelesen werden."
+
+msgid "Bookmarks"
+msgstr "Lesezeichen"
+
+msgid "Bookmark PC"
+msgstr "PC als Lesezeichen speichern"
+
+msgid "Unmapped"
+msgstr "Nicht zugeordnet"
+
+msgid "Ambiguous"
+msgstr "Mehrdeutig"
+
+msgid "Edit label"
+msgstr "Beschriftung bearbeiten"
+
+msgid "Save label"
+msgstr "Beschriftung speichern"
+
+msgid "Filter by label, path or address"
+msgstr "Nach Beschriftung, Pfad oder Adresse filtern"
+
+msgid "Bookmarks last until the debugger closes."
+msgstr "Lesezeichen bleiben bestehen, bis der Debugger geschlossen wird."
+
+msgid "Pause a native Linux process to follow bookmarks."
+msgstr "Halten Sie einen nativen Linux-Prozess an, um Lesezeichen zu folgen."
+
+msgid "Choose a readable file-backed address."
+msgstr "Wählen Sie eine lesbare dateigestützte Adresse."
+
+msgid "Use a single-line label of up to 255 bytes."
+msgstr "Verwenden Sie eine einzeilige Beschriftung mit bis zu 255 Bytes."
+
+msgid "Bookmark limit reached."
+msgstr "Lesezeichenlimit erreicht."
+
+msgid "Cannot allocate bookmark."
+msgstr "Lesezeichen kann nicht zugewiesen werden."
+
+msgid "Add bookmark"
+msgstr "Lesezeichen hinzufügen"
+
+msgid "Find in Hex..."
+msgstr "In Hex suchen..."
+
+msgid "Find in Hex"
+msgstr "In Hex suchen"
+
+msgid "Next match"
+msgstr "Nächster Treffer"
+
+msgid "Previous match"
+msgstr "Vorheriger Treffer"
+
+msgid "Use selection"
+msgstr "Auswahl verwenden"
+
+msgid "Enter a search pattern."
+msgstr "Geben Sie ein Suchmuster ein."
+
+msgid "Pattern exceeds 256 bytes."
+msgstr "Muster überschreitet 256 Bytes."
+
+msgid "Enter pairs of hex digits or ? wildcards."
+msgstr "Geben Sie Paare von Hex-Ziffern oder ?-Platzhalter ein."
+
+msgid "Cannot encode the search text."
+msgstr "Suchtext kann nicht kodiert werden."
+
+msgid "Show Hex and pause the target to search."
+msgstr "Zeigen Sie Hex an und halten Sie das Ziel an, um zu suchen."
+
+msgid "No matches in the current Hex view."
+msgstr "Keine Treffer in der aktuellen Hex-Ansicht."
+
+msgid "State Snapshot"
+msgstr "Zustands-Snapshot"
+
+msgid "Copy report"
+msgstr "Bericht kopieren"
+
+msgid "Frozen at capture time. Review sensitive values before copying."
+msgstr "Zum Erfassungszeitpunkt eingefroren. Überprüfen Sie sensible Werte vor dem Kopieren."
+
+msgid "page"
+msgstr "Seite"
+
+msgid "pages"
+msgstr "Seiten"
+
+msgid "Unsupported backend"
+msgstr "Nicht unterstütztes Backend"
+
+msgid "Trace or execute point enabled"
+msgstr "Trace oder Ausführungspunkt aktiviert"
+
+msgid "Outside registered range"
+msgstr "Außerhalb des registrierten Bereichs"
+
+msgid "Page limit exceeded"
+msgstr "Seitenlimit überschritten"
+
+msgid "Process exited"
+msgstr "Prozess beendet"
+
+msgid "Attached session"
+msgstr "Angehängte Sitzung"
+
+msgid "Page helper disabled"
+msgstr "Seiten-Hilfsprogramm deaktiviert"
+
+msgid "Page helper unavailable"
+msgstr "Seiten-Hilfsprogramm nicht verfügbar"
+
+msgid "Waiting for page helper"
+msgstr "Warten auf Seiten-Hilfsprogramm"
+
+msgid "Page size unavailable"
+msgstr "Seitengröße nicht verfügbar"
+
+msgid "No active data points"
+msgstr "Keine aktiven Datenpunkte"
+
+msgid "Memory map unavailable"
+msgstr "Speicherabbild nicht verfügbar"
+
+msgid "Unsupported memory mapping"
+msgstr "Nicht unterstützte Speicherzuordnung"
+
+msgid "Restart"
+msgstr "Neu starten"
+
+msgid "Shared mapping"
+msgstr "Gemeinsame Zuordnung"
+
+msgid "Executable mapping"
+msgstr "Ausführbare Zuordnung"
+
+msgid "Page is not read-write"
+msgstr "Seite ist nicht schreib- und lesbar"
+
+msgid "Monitor memory"
+msgstr "Speicher überwachen"
+
+msgid "Page is unmapped"
+msgstr "Seite ist nicht zugeordnet"
+
+msgid "Memory monitoring inactive"
+msgstr "Speicherüberwachung inaktiv"
+
+msgid "Protection batches"
+msgstr "Schutz-Stapel"
+
+msgid "Instruction retries"
+msgstr "Befehls-Wiederholungen"
+
+msgid "Mapping checks"
+msgstr "Zuordnungsprüfungen"
+
+msgid "Session totals. Retries include unrelated accesses on watched pages. Restart resets the counters."
+msgstr "Sitzungssummen. Wiederholungen umfassen nicht zugehörige Zugriffe auf überwachten Seiten. Neustart setzt die Zähler zurück."
+
+msgid "Copy address range"
+msgstr "Adressbereich kopieren"
+
+msgid "Copy all stack words"
+msgstr "Alle Stapelwörter kopieren"
+
+msgid "Copy changed registers"
+msgstr "Geänderte Register kopieren"
+
+msgid "Copy changed stack words"
+msgstr "Geänderte Stapelwörter kopieren"
+
+msgid "Copy selection size"
+msgstr "Auswahlgröße kopieren"
+
+msgid "Copy value details"
+msgstr "Wertdetails kopieren"
+
+msgid "Copy visible bytes"
+msgstr "Sichtbare Bytes kopieren"
+
+msgid "Copy visible instructions"
+msgstr "Sichtbare Befehle kopieren"
+
+msgid "Copy visible listing"
+msgstr "Sichtbare Auflistung kopieren"
+
+msgid "Ctrl+F to search. Press Enter on an action to edit its shortcut. Delete clears it."
+msgstr "Strg+F zum Suchen. Drücken Sie die Eingabetaste auf einer Aktion, um ihr Tastenkürzel zu bearbeiten. Entf löscht es."
+
+msgid "Follow operand in Disasm"
+msgstr "Operand in Disasm folgen"
+
+msgid "Follow operand in Hex"
+msgstr "Operand in Hex folgen"
+
+msgid "Copy SP"
+msgstr "SP kopieren"
+
+msgid "Copy return address"
+msgstr "Rücksprungadresse kopieren"
+
+msgid "Copy symbol / source"
+msgstr "Symbol / Quelle kopieren"
+
+msgid "Event TID"
+msgstr "Ereignis-TID"
+
+msgid "Follow SP in Hex"
+msgstr "SP in Hex folgen"
+
+msgid "Follow return in Disasm"
+msgstr "Rücksprung in Disasm folgen"
+
+msgid "Return address"
+msgstr "Rücksprungadresse"
+
+msgid "Selected TID"
+msgstr "Ausgewählte TID"
+
+msgid "Show PC in Memory Map"
+msgstr "PC im Speicherabbild anzeigen"
+
+msgid "Show SP in Memory Map"
+msgstr "SP im Speicherabbild anzeigen"
+
+msgid "Show in Modules"
+msgstr "In Modulen anzeigen"
+
+msgid "Stop reason"
+msgstr "Stoppgrund"
+
+msgid "Could not save CSV"
+msgstr "CSV konnte nicht gespeichert werden"
+
+msgid "Export CSV"
+msgstr "CSV exportieren"
+
+msgid "Export CSV..."
+msgstr "CSV exportieren..."
+
+msgid "Save all matching rows in the current order (Ctrl+S)"
+msgstr "Alle passenden Zeilen in der aktuellen Reihenfolge speichern (Strg+S)"
+
+msgid "Copy raw name"
+msgstr "Rohname kopieren"
+
+msgid "Name, path, status, size or @address"
+msgstr "Name, Pfad, Status, Größe oder @address"
+
+msgid "Name, type, size, address or @address"
+msgstr "Name, Typ, Größe, Adresse oder @address"
+
+msgid "Show in Memory Map"
+msgstr "In Speicherzuordnung anzeigen"
+
+msgid "Access + size"
+msgstr "Zugriff + Größe"
+
+msgid "Changed"
+msgstr "Geändert"
+
+msgid "New"
+msgstr "Neu"
+
+msgid "Path, mapping, permissions, @address or 0x…"
+msgstr "Pfad, Zuordnung, Berechtigungen, @address oder 0x…"
+
+msgid "Remapped"
+msgstr "Neu zugeordnet"
+
+msgid "Removed"
+msgstr "Entfernt"
+
+msgid "Resized"
+msgstr "Größe geändert"
+
+msgid "Mapping"
+msgstr "Zuordnung"
+
+msgid "Change"
+msgstr "Ändern"
+
+msgid "Anonymous"
+msgstr "Anonym"
+
+msgid "Special"
+msgstr "Spezial"
+
+msgid "Heap"
+msgstr "Heap"
+
+msgid "Private"
+msgstr "Privat"
+
+msgid "Shared"
+msgstr "Geteilt"
+
+msgid "Enlarge the debugger window."
+msgstr "Vergrößern Sie das Debugger-Fenster."
+
+msgid "Changed bits"
+msgstr "Geänderte Bits"
+
+msgid "Restore original value"
+msgstr "Ursprünglichen Wert wiederherstellen"
+
+msgid "Enter a valid 64-bit integer."
+msgstr "Geben Sie eine gültige 64-Bit-Ganzzahl ein."
+
+msgid "Enter a valid 32-bit integer."
+msgstr "Geben Sie eine gültige 32-Bit-Ganzzahl ein."
+
+msgid "Return to the thread that caused the stop (Ctrl+E)"
+msgstr "Zum Thread zurückkehren, der den Stopp verursacht hat (Strg+E)"
+
+msgid "Last stop"
+msgstr "Letzter Stopp"
+
+msgid "State, symbol, type, condition, log message or @address"
+msgstr "Status, Symbol, Typ, Bedingung, Protokollnachricht oder @address"
+
+msgid "Copy source path"
+msgstr "Quellpfad kopieren"
+
+msgid "Copy source location"
+msgstr "Quellort kopieren"
+
+msgid "Open source"
+msgstr "Quelle öffnen"
+
+msgid "Source code"
+msgstr "Quellcode"
+
+msgid "Relative source path. Choose a local file."
+msgstr "Relativer Quellpfad. Wählen Sie eine lokale Datei."
+
+msgid "Source file unavailable."
+msgstr "Quelldatei nicht verfügbar."
+
+msgid "Source file exceeds 2 MiB."
+msgstr "Quelldatei überschreitet 2 MiB."
+
+msgid "Expected a non-empty UTF-8 text file."
+msgstr "Nicht-leere UTF-8-Textdatei erwartet."
+
+msgid "Source line exceeds 16 KiB."
+msgstr "Quellzeile überschreitet 16 KiB."
+
+msgid "The recorded line is outside the local file."
+msgstr "Die aufgezeichnete Zeile liegt außerhalb der lokalen Datei."
+
+msgid "Choose local file"
+msgstr "Lokale Datei wählen"
+
+msgid "Source file exceeds 100,000 lines."
+msgstr "Quelldatei überschreitet 100.000 Zeilen."
+
+msgid "Invalid line number"
+msgstr "Ungültige Zeilennummer"
+
+msgid "Search wrapped"
+msgstr "Suche am Anfang fortgesetzt"
+
+msgid "No matches"
+msgstr "Keine Treffer"
+
+msgid "Find in source (Ctrl+F)"
+msgstr "In Quelle suchen (Strg+F)"
+
+msgid "Line number (Ctrl+G)"
+msgstr "Zeilennummer (Strg+G)"
+
+msgid "Go"
+msgstr "Los"
+
+msgid "Recorded line"
+msgstr "Aufgezeichnete Zeile"
+
+msgid "Current Source Line"
+msgstr "Aktuelle Quellzeile"
+
+msgid "Open source for the selected row (Ctrl+O)"
+msgstr "Quelle für die ausgewählte Zeile öffnen (Strg+O)"
+
+msgid "e.g."
+msgstr "z. B."
+
+msgid "SP-0x8, BP+0x10 or 0x7fff2020"
+msgstr "SP-0x8, BP+0x10 oder 0x7fff2020"
+
+msgid "Enter a mnemonic such as mov."
+msgstr "Geben Sie einen Mnemonic wie mov ein."
+
+msgid "Invalid color in Disassembly."
+msgstr "Ungültige Farbe in Disasm."
+
+msgid "Enter a byte such as CC."
+msgstr "Geben Sie ein Byte wie CC ein."
+
+msgid "Invalid color in Hex."
+msgstr "Ungültige Farbe in Hex."
+
+msgid "Enter a slot such as SP-0x8, BP+0x10 or 0x7fff2020."
+msgstr "Geben Sie einen Slot wie SP-0x8, BP+0x10 oder 0x7fff2020 ein."
+
+msgid "Invalid color in Stack."
+msgstr "Ungültige Farbe in Stapel."
+
+msgid "Enter a register such as RAX."
+msgstr "Geben Sie ein Register wie RAX ein."
+
+msgid "Invalid color in Registers."
+msgstr "Ungültige Farbe in Register."
+
+msgid "Use six hex digits, e.g. #82CFFF."
+msgstr "Verwenden Sie sechs Hex-Ziffern, z. B. #82CFFF."
+
+msgid "The rule list is full."
+msgstr "Die Regelliste ist voll."
+
+msgid "Choose a font between 4 and 96 points."
+msgstr "Wählen Sie eine Schriftgröße zwischen 4 und 96 Punkten."
+
+msgid "Could not restore the previous shortcuts."
+msgstr "Die vorherigen Tastenkürzel konnten nicht wiederhergestellt werden."
+
+msgid "Could not apply or save colors. Check the configuration directory."
+msgstr "Farben konnten nicht angewendet oder gespeichert werden. Prüfen Sie das Konfigurationsverzeichnis."
+
+msgid "Could not apply or save fonts. Check the configuration directory."
+msgstr "Schriftarten konnten nicht angewendet oder gespeichert werden. Prüfen Sie das Konfigurationsverzeichnis."
+
+msgid "Save failed and some settings could not be restored."
+msgstr "Speichern fehlgeschlagen und einige Einstellungen konnten nicht wiederhergestellt werden."
+
+msgid "Could not restore the previous debugger settings."
+msgstr "Die vorherigen Debugger-Einstellungen konnten nicht wiederhergestellt werden."
+
+msgid "Atari ST (unavailable)"
+msgstr "Atari ST (nicht verfügbar)"
+
+msgid "Auto (Generic AMD)"
+msgstr "Auto (Generisch AMD)"
+
+msgid "Auto (Generic Intel)"
+msgstr "Auto (Generisch Intel)"
+
+msgid "Auto (Generic x86)"
+msgstr "Auto (Generisch x86)"
+
+msgid "Emulator (.NET CIL)"
+msgstr "Emulator (.NET CIL)"
+
+msgid "Emulator (ARM32)"
+msgstr "Emulator (ARM32)"
+
+msgid "Emulator (ARM64)"
+msgstr "Emulator (ARM64)"
+
+msgid "Emulator (ARM64e)"
+msgstr "Emulator (ARM64e)"
+
+msgid "Emulator (AmigaOS)"
+msgstr "Emulator (AmigaOS)"
+
+msgid "Emulator (Atari ST)"
+msgstr "Emulator (Atari ST)"
+
+msgid "Emulator (CP/M 8080)"
+msgstr "Emulator (CP/M 8080)"
+
+msgid "Emulator (CP/M Z80)"
+msgstr "Emulator (CP/M Z80)"
+
+msgid "Emulator (CPU only)"
+msgstr "Emulator (nur CPU)"
+
+msgid "Emulator (Cell SPU)"
+msgstr "Emulator (Cell SPU)"
+
+msgid "Emulator (DOS loader)"
+msgstr "Emulator (DOS-Loader)"
+
+msgid "Emulator (DOS)"
+msgstr "Emulator (DOS)"
+
+msgid "Emulator (Dalvik)"
+msgstr "Emulator (Dalvik)"
+
+msgid "Emulator (ELF function)"
+msgstr "Emulator (ELF-Funktion)"
+
+msgid "Emulator (ELF initializer)"
+msgstr "Emulator (ELF-Initialisierer)"
+
+msgid "Emulator (FreeBSD)"
+msgstr "Emulator (FreeBSD)"
+
+msgid "Emulator (Linux)"
+msgstr "Emulator (Linux)"
+
+msgid "Emulator (MC6800)"
+msgstr "Emulator (MC6800)"
+
+msgid "Emulator (MC6809)"
+msgstr "Emulator (MC6809)"
+
+msgid "Emulator (MOS 6502)"
+msgstr "Emulator (MOS 6502)"
+
+msgid "Emulator (MS-DOS EXE)"
+msgstr "Emulator (MS-DOS EXE)"
+
+msgid "Emulator (OS/2)"
+msgstr "Emulator (OS/2)"
+
+msgid "Emulator (Win16)"
+msgstr "Emulator (Win16)"
+
+msgid "Emulator (Windows)"
+msgstr "Emulator (Windows)"
+
+msgid "Emulator (i386)"
+msgstr "Emulator (i386)"
+
+msgid "Emulator (macOS)"
+msgstr "Emulator (macOS)"
+
+msgid "Emulator (x86-64)"
+msgstr "Emulator (x86-64)"
+
+msgid "Real debugger"
+msgstr "Echter Debugger"
+
+msgid "Real debugger (Linux)"
+msgstr "Echter Debugger (Linux)"
+
+msgid "Real debugger (Windows)"
+msgstr "Echter Debugger (Windows)"
+
+msgid "Real debugger (host)"
+msgstr "Echter Debugger (Host)"
+
+msgid "Real debugger (macOS)"
+msgstr "Echter Debugger (macOS)"
+
+msgid "Program"
+msgstr "Programm"
+
+msgid "Arguments (leave empty for this target)"
+msgstr "Argumente (für dieses Ziel leer lassen)"
+
+msgid "After ELF initialization"
+msgstr "Nach ELF-Initialisierung"
+
+msgid "Initializers only"
+msgstr "Nur Initialisierer"
+
+msgid "Choose a function..."
+msgstr "Funktion wählen..."
+
+msgid "Choose an existing working directory."
+msgstr "Wählen Sie ein vorhandenes Arbeitsverzeichnis."
+
+msgid "A path or argument list is too long."
+msgstr "Ein Pfad oder eine Argumentliste ist zu lang."
+
+msgid "Choose a program to debug."
+msgstr "Wählen Sie ein zu debuggendes Programm."
+
+msgid "No compatible debugger is available for this program."
+msgstr "Für dieses Programm ist kein kompatibler Debugger verfügbar."
+
+msgid "Choose a valid backend, format, and debug breakpoint."
+msgstr "Wählen Sie ein gültiges Backend, Format und einen gültigen Debug-Haltepunkt."
+
+msgid "Argument list is too long for the selected export."
+msgstr "Argumentliste ist für den ausgewählten Export zu lang."
+
+msgid "Choose an exported ELF function."
+msgstr "Wählen Sie eine exportierte ELF-Funktion."
+
+msgid "This target has no command line. Clear the Arguments field."
+msgstr "Dieses Ziel hat keine Befehlszeile. Leeren Sie das Feld Argumente."
+
+msgid "Arguments contain an unterminated single quote."
+msgstr "Argumente enthalten ein nicht geschlossenes einfaches Anführungszeichen."
+
+msgid "Arguments contain an unterminated double quote."
+msgstr "Argumente enthalten ein nicht geschlossenes doppeltes Anführungszeichen."
+
+msgid "Arguments end with an incomplete backslash escape."
+msgstr "Argumente enden mit einer unvollständigen Backslash-Escape-Sequenz."
+
+msgid "DOS arguments cannot contain literal double quotes or line breaks."
+msgstr "DOS-Argumente dürfen keine wörtlichen doppelten Anführungszeichen oder Zeilenumbrüche enthalten."
+
+msgid "OS/2 command exceeds 8192 bytes including program name and quoting."
+msgstr "OS/2-Befehl überschreitet 8192 Bytes einschließlich Programmname und Anführungszeichen."
+
+msgid "Program compatibility changed. Review the settings and press Start again."
+msgstr "Programmkompatibilität geändert. Überprüfen Sie die Einstellungen und drücken Sie erneut Start."
+
+msgid "Check the project settings."
+msgstr "Überprüfen Sie die Projekteinstellungen."
+
+msgid "Emulation of this target is disabled in this build."
+msgstr "Die Emulation dieses Ziels ist in diesem Build deaktiviert."
+
+msgid "No compiled debugger backend supports this target on this host."
+msgstr "Kein kompiliertes Debugger-Backend unterstützt dieses Ziel auf diesem Host."
+
+msgid "Invalid Atari ST relocation table. Check offsets, overlap and termination."
+msgstr "Ungültige Atari-ST-Relokationstabelle. Überprüfen Sie Offsets, Überlappung und Terminierung."
+
+msgid "Commodore PRG / MOS 6502 / flat memory / PC 0x1A60"
+msgstr "Commodore PRG / MOS 6502 / flacher Speicher / PC 0x1A60"
+
+msgid "Atari PRG unavailable / choose MOS 6502 for code at 0x1A60"
+msgstr "Atari PRG nicht verfügbar / MOS 6502 für Code bei 0x1A60 wählen"
+
+msgid "DOS stub only / x86 / MS-DOS"
+msgstr "Nur DOS-Stub / x86 / MS-DOS"
+
+msgid "The host loader will validate this file; no emulator format was detected."
+msgstr "Der Host-Loader validiert diese Datei; es wurde kein Emulator-Format erkannt."
+
+msgid "8-bit stack"
+msgstr "8-Bit-Stapel"
+
+msgid "16-bit stack"
+msgstr "16-Bit-Stapel"
+
+msgid "32-bit stack"
+msgstr "32-Bit-Stapel"
+
+msgid "64-bit stack"
+msgstr "64-Bit-Stapel"
+
+msgid "128-bit stack"
+msgstr "128-Bit-Stapel"
+
+msgid "Universal Mach-O / i386 / CPU only"
+msgstr "Universal Mach-O / i386 / nur CPU"
+
+msgid "Universal Mach-O / x86-64 / CPU only"
+msgstr "Universal Mach-O / x86-64 / nur CPU"
+
+msgid "Universal Mach-O / ARM32 / CPU only"
+msgstr "Universal Mach-O / ARM32 / nur CPU"
+
+msgid "Universal Mach-O / ARM64 / macOS"
+msgstr "Universal Mach-O / ARM64 / macOS"
+
+msgid "Universal Mach-O / ARM64e / macOS"
+msgstr "Universal Mach-O / ARM64e / macOS"
+
+msgid "Enter --export=NAME first in Arguments to select a long ELF function name."
+msgstr "Geben Sie --export=NAME zuerst in Argumente ein, um einen langen ELF-Funktionsnamen auszuwählen."
+
+msgid "Select a function compatible with (argc, argv, envp).\nFor other exports, put --export=NAME first in Arguments."
+msgstr "Wählen Sie eine Funktion, die mit (argc, argv, envp) kompatibel ist.\nFür andere Exporte geben Sie --export=NAME zuerst in Argumente ein."
+
+msgid "No ELF initializer. Open the executable that loads this library."
+msgstr "Kein ELF-Initialisierer. Öffnen Sie die ausführbare Datei, die diese Bibliothek lädt."
+
+msgid "Cannot start this ET_DYN library alone. Open the executable that loads it."
+msgstr "Diese ET_DYN-Bibliothek kann nicht allein gestartet werden. Öffnen Sie die ausführbare Datei, die sie lädt."
+
+msgid "The ELF header is incomplete or unsupported."
+msgstr "Der ELF-Header ist unvollständig oder wird nicht unterstützt."
+
+msgid "Choose an ELF executable; relocatable objects cannot be launched."
+msgstr "Wählen Sie eine ausführbare ELF-Datei; relokatierbare Objekte können nicht gestartet werden."
+
+msgid "This ELF OS ABI is not supported by the Linux debugging backends."
+msgstr "Dieses ELF-OS-ABI wird von den Linux-Debugging-Backends nicht unterstützt."
+
+msgid "Emulation unavailable for this ET_DYN image. Check the entry point, interpreter and dependencies."
+msgstr "Emulation für dieses ET_DYN-Abbild nicht verfügbar. Überprüfen Sie Einstiegspunkt, Interpreter und Abhängigkeiten."
+
+msgid "Cannot load this ARM ET_DYN image. Check the entry, interpreter and local dependencies."
+msgstr "Dieses ARM-ET_DYN-Abbild kann nicht geladen werden. Überprüfen Sie Einstiegspunkt, Interpreter und lokale Abhängigkeiten."
+
+msgid "ELF32 / x86 / Linux shared library"
+msgstr "ELF32 / x86 / Linux-Shared-Library"
+
+msgid "ELF32 / ARM32 / Linux shared library"
+msgstr "ELF32 / ARM32 / Linux-Shared-Library"
+
+msgid "ELF32 / Thumb / Linux shared library"
+msgstr "ELF32 / Thumb / Linux-Shared-Library"
+
+msgid "ELF32 / RISC-V 32 / Linux shared library"
+msgstr "ELF32 / RISC-V 32 / Linux-Shared-Library"
+
+msgid "ELF32 / MIPS32 LE / Linux shared library"
+msgstr "ELF32 / MIPS32 LE / Linux-Shared-Library"
+
+msgid "ELF32 / MIPS32 BE / Linux shared library"
+msgstr "ELF32 / MIPS32 BE / Linux-Shared-Library"
+
+msgid "ELF64 / x86-64 / Linux shared library"
+msgstr "ELF64 / x86-64 / Linux-Shared-Library"
+
+msgid "ELF64 / ARM64 / Linux shared library"
+msgstr "ELF64 / ARM64 / Linux-Shared-Library"
+
+msgid "ELF64 / RISC-V 64 / Linux shared library"
+msgstr "ELF64 / RISC-V 64 / Linux-Shared-Library"
+
+msgid "ELF64 / MIPS64 LE / Linux shared library"
+msgstr "ELF64 / MIPS64 LE / Linux-Shared-Library"
+
+msgid "ELF64 / MIPS64 BE / Linux shared library"
+msgstr "ELF64 / MIPS64 BE / Linux-Shared-Library"
+
+msgid "Target exited with code"
+msgstr "Ziel beendet mit Code"
+
+msgid "Choose another program to launch."
+msgstr "Wählen Sie ein anderes Programm zum Starten."
+
+msgid "Symbols loaded"
+msgstr "Symbole geladen"
+
+msgid "Symbols unloaded"
+msgstr "Symbole entladen"
+
+msgid "Choose a program to detect debugging options."
+msgstr "Wählen Sie ein Programm, um Debugging-Einstellungen zu erkennen."
+
+msgid "Choose a readable regular program file."
+msgstr "Wählen Sie eine lesbare reguläre Programmdatei."
+
+msgid "The program file is empty or could not be read."
+msgstr "Die Programmdatei ist leer oder konnte nicht gelesen werden."
+
+msgid "Shortcuts Editor"
+msgstr "Tastenkürzel-Editor"
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Reset All"
+msgstr "Alle zurücksetzen"
+
+msgid "Press the new shortcut"
+msgstr "Drücken Sie das neue Tastenkürzel"
+
+msgid "%s is already used by \"%s\"."
+msgstr "%s wird bereits von „%s“ verwendet."
+
+msgid "Press Ctrl, Alt or Meta with a key, or a function key."
+msgstr "Drücken Sie eine Taste mit Strg, Alt oder Meta oder eine Funktionstaste."
+
+msgid "Choose working directory (Ctrl+Shift+O)"
+msgstr "Arbeitsverzeichnis wählen (Strg+Umschalt+O)"
+
+msgid "Open program (Ctrl+O)"
+msgstr "Programm öffnen (Strg+O)"
+
+msgid "Unknown executable format"
+msgstr "Unbekanntes ausführbares Format"
+
+msgid "ELF executable"
+msgstr "Ausführbare ELF-Datei"
+
+msgid "Universal Mach-O"
+msgstr "Universal Mach-O"
+
+msgid "Motorola S-record / choose target CPU"
+msgstr "Motorola S-Record / Ziel-CPU wählen"
+
+msgid "Commodore PRG / MOS 6502 / flat memory"
+msgstr "Commodore PRG / MOS 6502 / flacher Speicher"
+
+msgid "The DOS executable header is incomplete."
+msgstr "Der DOS-Header der ausführbaren Datei ist unvollständig."
+
+msgid "The Windows PE header is incomplete."
+msgstr "Der Windows-PE-Header ist unvollständig."
+
+msgid "Unsupported PE machine or incompatible optional header."
+msgstr "Nicht unterstützte PE-Maschine oder inkompatibler optionaler Header."
+
+msgid "No usable DOS loader entry point."
+msgstr "Kein verwendbarer DOS-Loader-Einstiegspunkt."
+
+msgid "The emulator calls the DLL entry point with DLL_PROCESS_ATTACH."
+msgstr "Der Emulator ruft den DLL-Einstiegspunkt mit DLL_PROCESS_ATTACH auf."
+
+msgid "This DLL has no entry point. Open a program that calls its exports to step through them."
+msgstr "Diese DLL hat keinen Einstiegspunkt. Öffnen Sie ein Programm, das ihre Exporte aufruft, um sie schrittweise durchzugehen."
+
+msgid "Choose a little-endian x86, ARM32 or ARM64 ELF target."
+msgstr "Wählen Sie ein Little-Endian-x86-, ARM32- oder ARM64-ELF-Ziel."
+
+msgid "ARM64 ELF requires the emulator backend."
+msgstr "ARM64-ELF erfordert das Emulator-Backend."
+
+msgid "RISC-V emulation is unavailable in this build."
+msgstr "RISC-V-Emulation ist in diesem Build nicht verfügbar."
+
+msgid "SPU emulation is unavailable in this build."
+msgstr "SPU-Emulation ist in diesem Build nicht verfügbar."
+
+msgid "IA-64 Windows emulation is unavailable in this build."
+msgstr "IA-64-Windows-Emulation ist in diesem Build nicht verfügbar."
+
+msgid "Invalid universal table or slice header."
+msgstr "Ungültige Universal-Tabelle oder ungültiger Slice-Header."
+
+msgid "Invalid ARM64 load commands or missing executable LC_MAIN / LC_UNIXTHREAD entry."
+msgstr "Ungültige ARM64-Ladebefehle oder fehlender ausführbarer LC_MAIN- / LC_UNIXTHREAD-Eintrag."
+
+msgid "Incomplete or oversized Atari ST executable."
+msgstr "Unvollständige oder zu große ausführbare Atari-ST-Datei."
+
+msgid "Incomplete or unsupported Amiga Hunk segments or relocations."
+msgstr "Unvollständige oder nicht unterstützte Amiga-Hunk-Segmente oder -Relokationen."
+
+msgid "Specify a static method in Arguments, e.g. --method=Demo::Main()System.Int32"
+msgstr "Geben Sie eine statische Methode in Argumente an, z. B. --method=Demo::Main()System.Int32"
+
+msgid "Specify a static method without arguments, e.g. LDemo;->start()V, in Arguments."
+msgstr "Geben Sie eine statische Methode ohne Argumente, z. B. LDemo;->start()V, in Argumente an."
+
+msgid "Expected a Win16 NE executable with a valid code segment and stack."
+msgstr "Erwartet wurde eine ausführbare Win16-NE-Datei mit gültigem Codesegment und Stapel."
+
+msgid "Expected an OS/2 LX executable with a valid entry page and stack."
+msgstr "Erwartet wurde eine ausführbare OS/2-LX-Datei mit gültiger Einstiegsseite und Stapel."
+
+msgid "Low contrast. Text may be hard to read."
+msgstr "Geringer Kontrast. Text ist möglicherweise schwer lesbar."
+
+msgid "Run Script..."
+msgstr "Skript ausführen..."
+
+msgid "Run Script"
+msgstr "Skript ausführen"
+
+msgid "Script"
+msgstr "Skript"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Select a script and a program."
+msgstr "Wählen Sie ein Skript und ein Programm."
+
+msgid "Script finished"
+msgstr "Skript beendet"
+
+msgid "Script failed"
+msgstr "Skript fehlgeschlagen"
+
+msgid "Running script…"
+msgstr "Skript wird ausgeführt…"
+
+msgid "Backend"
+msgstr "Backend"
+
+msgid "Emulator (xxdebug)"
+msgstr "Emulator (xxdebug)"
+
+msgid "Emulator (direct)"
+msgstr "Emulator (direkt)"
+
+msgid "Native (Linux)"
+msgstr "Nativ (Linux)"
+
+msgid "Check syntax"
+msgstr "Syntax prüfen"
+
+msgid "Syntax OK"
+msgstr "Syntax OK"
+
+msgid "Save selection"
+msgstr "Auswahl speichern"
+
+msgid "Save output"
+msgstr "Ausgabe speichern"
+
+msgid "Auto-scroll"
+msgstr "Automatisch scrollen"
+
+msgid "Find in output (Ctrl+F)"
+msgstr "In Ausgabe suchen (Strg+F)"
+
+msgid "Next (F3)"
+msgstr "Nächster (F3)"
+
+msgid "Previous match with Shift+F3"
+msgstr "Vorheriger Treffer mit Umschalt+F3"
+
+msgid "Save selection or visible log (Ctrl+S)"
+msgstr "Auswahl oder sichtbares Protokoll speichern (Strg+S)"
+
+msgid "Separate session. Output shows the last 262144 characters."
+msgstr "Separate Sitzung. Ausgabe zeigt die letzten 262144 Zeichen."
