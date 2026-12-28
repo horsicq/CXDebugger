@@ -21,6 +21,14 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
 ```
 
+## Interface language
+
+In the Linux desktop app, open **Options → Preferences → General → Language**
+and select English, Русский, Deutsch or Español. Choose **Apply** to switch
+languages immediately. The executable includes the translations from `po/`.
+To add a language, create its UTF-8 PO file and register its code and native
+name with `cx_embed_language` in `CMakeLists.txt`.
+
 ## Run
 
 ```sh

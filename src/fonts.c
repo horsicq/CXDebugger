@@ -48,7 +48,6 @@ static PangoFontDescription *describe(const xxwidgets_font *font)
 
 static const char *const roles[] = {"Controls", "Tables", "Trees", "Text fields"};
 static const char *const themes[] = {"System", "Light", "Dark"};
-static const char *const languages[] = {"en", "ru"};
 
 static int selection(GKeyFile *ini, const char *key, const char *const *names, size_t count)
 {
@@ -78,8 +77,10 @@ static void theme_set(GtkWidget *window, int index)
 
 static gboolean language_set(xxwidgets_app *app, GtkWidget *window, int index)
 {
-    xxwidgets_status status = index ? xxwidgets_app_load_po(app, russian_catalog, sizeof(russian_catalog), NULL)
-                                    : xxwidgets_app_clear_translation(app);
+    if (index < 0 || index >= (int)G_N_ELEMENTS(languages)) return FALSE;
+    xxwidgets_status status = languages[index].data
+                                  ? xxwidgets_app_load_po(app, languages[index].data, languages[index].size, NULL)
+                                  : xxwidgets_app_clear_translation(app);
     if (status != XXWIDGETS_OK) return FALSE;
     g_object_set_data(G_OBJECT(window), "cx-language", GINT_TO_POINTER(index));
     return TRUE;
@@ -114,7 +115,11 @@ void cxdebugger_general_load(xxwidgets_app *app, xxwidgets_widget *owner)
     if (g_key_file_load_from_file(ini, path, G_KEY_FILE_NONE, NULL)) {
         int theme = selection(ini, "Theme", themes, G_N_ELEMENTS(themes));
         if (theme) theme_set(window, theme);
-        language_set(app, window, selection(ini, "Language", languages, G_N_ELEMENTS(languages)));
+        char *code = g_key_file_get_string(ini, "General", "Language", NULL);
+        size_t language = 0;
+        while (language < G_N_ELEMENTS(languages) && g_strcmp0(code, languages[language].code)) ++language;
+        g_free(code);
+        language_set(app, window, language < G_N_ELEMENTS(languages) ? (int)language : 0);
         xxwidgets_font_options fonts;
         xxwidgets_app_get_font_options(app, &fonts);
         for (size_t i = 0; i < G_N_ELEMENTS(roles); ++i) read_font(ini, roles[i], &fonts.fonts[i]);
@@ -171,7 +176,7 @@ gboolean cxdebugger_fonts_apply(FontRow *rows, General *general, xxwidgets_app *
         write_font(ini, roles[j], &next.fonts[j]);
     }
     g_key_file_set_string(ini, "General", "Theme", themes[theme]);
-    g_key_file_set_string(ini, "General", "Language", languages[language]);
+    g_key_file_set_string(ini, "General", "Language", languages[language].code);
     gboolean lang_changed = language != general->original_language;
     gboolean ok = i == COUNT && !g_mkdir_with_parents(dir, 0700) &&
                   xxwidgets_app_set_font_options(app, &next) == XXWIDGETS_OK &&
@@ -325,8 +330,8 @@ void cxdebugger_general_page(General *general, xxwidgets_app *app, xxwidgets_wid
     gtk_widget_set_name(general->language, "cx-language");
     for (size_t i = 0; i < G_N_ELEMENTS(themes); ++i)
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(general->theme), xxwidgets_app_gettext(app, themes[i]));
-    gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(general->language), "English");
-    gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(general->language), "Русский");
+    for (size_t i = 0; i < G_N_ELEMENTS(languages); ++i)
+        gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(general->language), languages[i].label);
     gtk_combo_box_set_active(GTK_COMBO_BOX(general->theme), general->original_theme);
     gtk_combo_box_set_active(GTK_COMBO_BOX(general->language), general->original_language);
     for (int i = 0; i < 2; ++i) {

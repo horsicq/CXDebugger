@@ -1,1 +1,10 @@
-static const unsigned char russian_catalog[] = { @cx_ru@ };
+#include <stddef.h>
+
+@cx_catalog_data@
+static const struct {
+    const char *code, *label;
+    const unsigned char *data;
+    size_t size;
+} languages[] = {
+    {"en", "English", NULL, 0},
+@cx_catalog_entries@};
