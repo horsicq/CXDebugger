@@ -116,7 +116,9 @@ int cx_mark_available(uint64_t pid, uint64_t address)
 static void add_region(const cx_linux_region *r, void *data)
 {
     add_request *req = data;
-    if (!can_mark(r, req->address)) return;
+    /* Keep the first match until cx_mark_add commits or frees any new
+       allocation, even if the reader delivers the same row again. */
+    if (req->result || !can_mark(r, req->address)) return;
     uint64_t offset = r->offset + (req->address - r->start);
     cx_bookmarks *marks = req->marks;
     for (size_t i = 0; i < marks->count; ++i) {

@@ -462,6 +462,8 @@ if(BUILD_TESTING AND CXDEBUGGER_BUILD_TUI AND UNIX AND NOT CMAKE_CROSSCOMPILING)
 endif()
 
 if(BUILD_TESTING AND UNIX AND NOT CMAKE_CROSSCOMPILING)
+    add_executable(CXDebuggerBookmarkLifetimeTests tests/test_bookmark_lifetime.c)
+    add_test(NAME cxdebugger_bookmark_lifetime COMMAND CXDebuggerBookmarkLifetimeTests)
     find_package(Python3 COMPONENTS Interpreter QUIET)
     set(_cxdebugger_console_fixture "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
     set(_cxdebugger_console_elf "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_elf64")
