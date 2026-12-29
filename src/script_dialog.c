@@ -5,12 +5,15 @@
 #include "dialog_key.h"
 #include <string.h>
 
+typedef struct ScriptWait ScriptWait;
+
 typedef struct {
     xxwidgets_app *app;
     GtkWidget *dialog, *fields, *script, *target, *arguments, *format, *options, *adapter, *status, *output;
     GtkWidget *search, *follow, *search_status;
     gboolean checking;
     GSubprocess *child;
+    ScriptWait *wait;
     guint timer;
     gboolean stopped;
     char pending[4];
@@ -67,6 +70,59 @@ static void running(ScriptDialog *d, gboolean active)
     gtk_dialog_set_response_sensitive(GTK_DIALOG(d->dialog), GTK_RESPONSE_CANCEL, active);
 }
 
+/* The async result owns its source object. Its callback may outlive the
+   stack-allocated dialog, so destruction must detach the back pointer. */
+struct ScriptWait {
+    ScriptDialog *dialog;
+    GError *read_error;
+};
+
+static void child_finished(GObject *source, GAsyncResult *result, gpointer data)
+{
+    ScriptWait *wait = data;
+    ScriptDialog *d = wait->dialog;
+    GSubprocess *child = G_SUBPROCESS(source);
+    GError *error = NULL;
+    gboolean ok = g_subprocess_wait_finish(child, result, &error) && g_subprocess_get_successful(child);
+    if (d) {
+        d->wait = NULL;
+        gtk_label_set_text(GTK_LABEL(d->status), wait->read_error ? wait->read_error->message :
+                           error ? error->message : d->stopped ? TR("Stopped") :
+                           ok ? (d->checking ? TR("Syntax OK") : TR("Script finished")) : TR("Script failed"));
+        g_clear_object(&d->child);
+        running(d, FALSE);
+    }
+    g_clear_error(&error);
+    g_clear_error(&wait->read_error);
+    g_free(wait);
+}
+
+static void stop_script(ScriptDialog *d)
+{
+    d->stopped = TRUE;
+    g_subprocess_force_exit(d->child);
+    gtk_dialog_set_response_sensitive(GTK_DIALOG(d->dialog), GTK_RESPONSE_CANCEL, FALSE);
+}
+
+static void dialog_destroyed(GtkWidget *widget, gpointer data)
+{
+    ScriptDialog *d = data;
+    (void)widget;
+    d->dialog = NULL;
+    if (d->timer) {
+        g_source_remove(d->timer);
+        d->timer = 0;
+    }
+    if (d->wait) {
+        d->wait->dialog = NULL;
+        d->wait = NULL;
+    }
+    if (d->child) {
+        g_subprocess_force_exit(d->child);
+        g_clear_object(&d->child);
+    }
+}
+
 /* Bound both the work per GTK tick and the displayed transcript. */
 static gboolean read_output(gpointer data)
 {
@@ -114,13 +170,13 @@ static gboolean read_output(gpointer data)
         return G_SOURCE_CONTINUE;
     }
     if (error) g_subprocess_force_exit(d->child);
-    gboolean ok = g_subprocess_wait(d->child, NULL, NULL) && g_subprocess_get_successful(d->child);
-    gtk_label_set_text(GTK_LABEL(d->status), error ? error->message : d->stopped ? TR("Stopped") :
-                       ok ? (d->checking ? TR("Syntax OK") : TR("Script finished")) : TR("Script failed"));
-    g_clear_error(&error);
-    g_clear_object(&d->child);
+    /* The transcript is drained, but the child can still be running.
+       Leave Stop and Close active until asynchronous completion. */
     d->timer = 0;
-    running(d, FALSE);
+    d->wait = g_new0(ScriptWait, 1);
+    d->wait->dialog = d;
+    d->wait->read_error = error;
+    g_subprocess_wait_async(d->child, NULL, child_finished, d->wait);
     return G_SOURCE_REMOVE;
 }
 
@@ -361,23 +417,16 @@ void cx_script_dialog(xxwidgets_app *app, GtkWindow *owner, const char *program)
     g_signal_connect(d->search, "changed", G_CALLBACK(reset_search_status), d);
     g_signal_connect(transcript(d), "changed", G_CALLBACK(reset_search_status), d);
     running(d, FALSE);
+    g_signal_connect(d->dialog, "destroy", G_CALLBACK(dialog_destroyed), d);
     g_signal_connect(d->dialog, "key-press-event", G_CALLBACK(keys), d);
     gtk_widget_show_all(d->dialog);
     for (;;) {
         int response = gtk_dialog_run(GTK_DIALOG(d->dialog));
+        if (!d->dialog) break;
         if ((response == GTK_RESPONSE_APPLY || response == GTK_RESPONSE_HELP) && !d->child) launch(d, response == GTK_RESPONSE_HELP);
-        else if (response == GTK_RESPONSE_CANCEL && d->child) {
-            d->stopped = TRUE;
-            g_subprocess_force_exit(d->child);
-            gtk_dialog_set_response_sensitive(GTK_DIALOG(d->dialog), GTK_RESPONSE_CANCEL, FALSE);
-        } else break;
+        else if (response == GTK_RESPONSE_CANCEL && d->child) stop_script(d);
+        else break;
     }
-    if (d->timer) g_source_remove(d->timer);
-    if (d->child) {
-        g_subprocess_force_exit(d->child);
-        g_subprocess_wait(d->child, NULL, NULL);
-        g_object_unref(d->child);
-    }
-    gtk_widget_destroy(d->dialog);
+    if (d->dialog) gtk_widget_destroy(d->dialog);
     g_free(d->dir);
 }

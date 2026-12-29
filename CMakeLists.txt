@@ -5,11 +5,7 @@ project(CXDebugger VERSION 0.1.0
     LANGUAGES C)
 
 include(GNUInstallDirs)
-if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_console_registers.c")
-    include(CTest)
-else()
-    set(BUILD_TESTING OFF)
-endif()
+include(CTest)
 # Compile only the optional format streams used by this application.
 if(NOT TARGET xxfclib::xxfclib)
     set(XXFC_ENABLE_STREAM_DATASTRUCTS OFF)
@@ -327,99 +323,120 @@ endif()
 install(TARGETS ${_cxdebugger_frontends}
     RUNTIME DESTINATION "${CMAKE_INSTALL_BINDIR}" BUNDLE DESTINATION .)
 
+
+# A source distribution can omit individual tests, including those in a
+# separate dependency checkout. Report only inputs needed on this platform.
+function(cxdebugger_test_files result)
+    set(available TRUE)
+    foreach(path IN LISTS ARGN)
+        cmake_path(ABSOLUTE_PATH path NORMALIZE)
+        if(NOT EXISTS "${path}" OR IS_DIRECTORY "${path}")
+            set_property(DIRECTORY APPEND PROPERTY CXDEBUGGER_MISSING_TEST_FILES "${path}")
+            set(available FALSE)
+        endif()
+    endforeach()
+    set(${result} ${available} PARENT_SCOPE)
+endfunction()
+
+# Check the source before creating either the executable or the CTest entry.
+# RUNNER can prefix a compiled test or specify the interpreter for a script.
+function(cxdebugger_test name source)
+    cmake_parse_arguments(PARSE_ARGV 2 T "" "TARGET;TIMEOUT;LABELS;SKIP_RETURN_CODE" "LINK;RUNNER;ARGS")
+    if(T_UNPARSED_ARGUMENTS OR T_KEYWORDS_MISSING_VALUES)
+        message(FATAL_ERROR "Invalid test arguments for ${name}: ${T_UNPARSED_ARGUMENTS} ${T_KEYWORDS_MISSING_VALUES}")
+    endif()
+    cxdebugger_test_files(available "${source}")
+    if(NOT available)
+        return()
+    endif()
+    if(T_TARGET)
+        add_executable(${T_TARGET} "${source}")
+        target_compile_features(${T_TARGET} PRIVATE c_std_11)
+        if(T_LINK)
+            target_link_libraries(${T_TARGET} PRIVATE ${T_LINK})
+        endif()
+        set(command "${T_TARGET}")
+        if(T_RUNNER)
+            set(command "$<TARGET_FILE:${T_TARGET}>")
+        endif()
+    else()
+        set(command "${CMAKE_CURRENT_SOURCE_DIR}/${source}")
+    endif()
+    add_test(NAME "${name}" COMMAND ${T_RUNNER} "${command}" ${T_ARGS})
+    foreach(prop TIMEOUT LABELS SKIP_RETURN_CODE)
+        if(DEFINED T_${prop})
+            set_property(TEST "${name}" PROPERTY ${prop} "${T_${prop}}")
+        endif()
+    endforeach()
+endfunction()
+
 if(BUILD_TESTING AND NOT CMAKE_CROSSCOMPILING)
-    add_executable(CXDebuggerArchitectureTests "${CXDEBUGGER_XXWIDGETS_SOURCE_DIR}/tests/test_debugger_arch.c")
-    target_link_libraries(CXDebuggerArchitectureTests PRIVATE xxwidgets::xxwidgets)
-    add_test(NAME cxdebugger_register_architectures COMMAND CXDebuggerArchitectureTests)
-    add_executable(CXDebuggerConsoleRegisterTests tests/test_console_registers.c)
-    target_link_libraries(CXDebuggerConsoleRegisterTests PRIVATE cxdebugger_console_target)
-    target_compile_features(CXDebuggerConsoleRegisterTests PRIVATE c_std_11)
-    add_test(NAME cxdebugger_console_registers COMMAND CXDebuggerConsoleRegisterTests)
-    set_tests_properties(cxdebugger_console_registers PROPERTIES TIMEOUT 15)
-    add_executable(CXDebuggerSoftwareEncodingTests tests/test_software_encodings.c)
-    target_link_libraries(CXDebuggerSoftwareEncodingTests PRIVATE xxdebug::xxdebug)
-    target_compile_features(CXDebuggerSoftwareEncodingTests PRIVATE c_std_11)
-    add_test(NAME cxdebugger_software_encodings COMMAND CXDebuggerSoftwareEncodingTests)
-    set_tests_properties(cxdebugger_software_encodings PROPERTIES TIMEOUT 30 LABELS "breakpoints;backend")
+    cxdebugger_test(cxdebugger_register_architectures "${CXDEBUGGER_XXWIDGETS_SOURCE_DIR}/tests/test_debugger_arch.c"
+        TARGET CXDebuggerArchitectureTests LINK xxwidgets::xxwidgets)
+    cxdebugger_test(cxdebugger_console_registers tests/test_console_registers.c
+        TARGET CXDebuggerConsoleRegisterTests LINK cxdebugger_console_target
+        TIMEOUT 15)
+    cxdebugger_test(cxdebugger_software_encodings tests/test_software_encodings.c
+        TARGET CXDebuggerSoftwareEncodingTests LINK xxdebug::xxdebug
+        TIMEOUT 30 LABELS "breakpoints;backend")
     if(EXISTS "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
-        add_executable(CXDebuggerBreakpointTypeTests tests/test_breakpoint_types.c)
-        target_link_libraries(CXDebuggerBreakpointTypeTests PRIVATE xxdebug::xxdebug)
-        target_compile_features(CXDebuggerBreakpointTypeTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_breakpoint_types
-            COMMAND CXDebuggerBreakpointTypeTests "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
-        set_tests_properties(cxdebugger_breakpoint_types PROPERTIES TIMEOUT 30 LABELS "breakpoints;backend")
-        add_executable(CXDebuggerBreakpointAccessTests tests/test_breakpoint_access.c)
-        target_link_libraries(CXDebuggerBreakpointAccessTests PRIVATE xxdebug::xxdebug)
-        target_compile_features(CXDebuggerBreakpointAccessTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_breakpoint_access
-            COMMAND CXDebuggerBreakpointAccessTests "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
-        set_tests_properties(cxdebugger_breakpoint_access PROPERTIES TIMEOUT 30 LABELS "breakpoints;backend")
-        add_executable(CXDebuggerBreakpointPolicyTests tests/test_breakpoint_policy.c)
-        target_link_libraries(CXDebuggerBreakpointPolicyTests PRIVATE xxdebug::xxdebug)
-        target_compile_features(CXDebuggerBreakpointPolicyTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_breakpoint_policy
-            COMMAND CXDebuggerBreakpointPolicyTests "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
-        set_tests_properties(cxdebugger_breakpoint_policy PROPERTIES TIMEOUT 30 LABELS "breakpoints;backend")
+        cxdebugger_test(cxdebugger_breakpoint_types tests/test_breakpoint_types.c
+            TARGET CXDebuggerBreakpointTypeTests LINK xxdebug::xxdebug
+            ARGS "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com"
+            TIMEOUT 30 LABELS "breakpoints;backend")
+        cxdebugger_test(cxdebugger_breakpoint_access tests/test_breakpoint_access.c
+            TARGET CXDebuggerBreakpointAccessTests LINK xxdebug::xxdebug
+            ARGS "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com"
+            TIMEOUT 30 LABELS "breakpoints;backend")
+        cxdebugger_test(cxdebugger_breakpoint_policy tests/test_breakpoint_policy.c
+            TARGET CXDebuggerBreakpointPolicyTests LINK xxdebug::xxdebug
+            ARGS "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com"
+            TIMEOUT 30 LABELS "breakpoints;backend")
     endif()
 endif()
 
 if(BUILD_TESTING AND TARGET cxdebugger_worker AND NOT CMAKE_CROSSCOMPILING)
     set(_cxdebugger_test_fixture "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
     if(EXISTS "${_cxdebugger_test_fixture}")
-        add_executable(CXDebuggerProjectTests tests/test_project_launch.c)
-        target_link_libraries(CXDebuggerProjectTests PRIVATE cxdebugger_worker)
-        target_compile_features(CXDebuggerProjectTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_project_launch
-            COMMAND CXDebuggerProjectTests "${_cxdebugger_test_fixture}")
-        set_tests_properties(cxdebugger_project_launch PROPERTIES TIMEOUT 30)
-        add_executable(CXDebuggerWorkerBreakpointTypeTests tests/test_worker_breakpoint_types.c)
-        target_link_libraries(CXDebuggerWorkerBreakpointTypeTests PRIVATE cxdebugger_worker)
-        target_compile_features(CXDebuggerWorkerBreakpointTypeTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_worker_breakpoint_types
-            COMMAND CXDebuggerWorkerBreakpointTypeTests "${_cxdebugger_test_fixture}")
-        set_tests_properties(cxdebugger_worker_breakpoint_types PROPERTIES TIMEOUT 30 LABELS "breakpoints;worker")
-        add_executable(CXDebuggerWorkerBreakpointAccessTests tests/test_worker_breakpoint_access.c)
-        target_link_libraries(CXDebuggerWorkerBreakpointAccessTests PRIVATE cxdebugger_worker)
-        target_compile_features(CXDebuggerWorkerBreakpointAccessTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_worker_breakpoint_access
-            COMMAND CXDebuggerWorkerBreakpointAccessTests "${_cxdebugger_test_fixture}")
-        set_tests_properties(cxdebugger_worker_breakpoint_access PROPERTIES TIMEOUT 30 LABELS "breakpoints;worker")
-        add_executable(CXDebuggerWorkerBreakpointPolicyTests tests/test_worker_breakpoint_policy.c)
-        target_link_libraries(CXDebuggerWorkerBreakpointPolicyTests PRIVATE cxdebugger_worker)
-        target_compile_features(CXDebuggerWorkerBreakpointPolicyTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_worker_breakpoint_policy
-            COMMAND CXDebuggerWorkerBreakpointPolicyTests "${_cxdebugger_test_fixture}")
-        set_tests_properties(cxdebugger_worker_breakpoint_policy PROPERTIES TIMEOUT 30 LABELS "breakpoints;worker")
-        add_executable(CXDebuggerWorkerSoftwareEncodingTests tests/test_worker_software_encodings.c)
-        target_link_libraries(CXDebuggerWorkerSoftwareEncodingTests PRIVATE cxdebugger_worker)
-        target_compile_features(CXDebuggerWorkerSoftwareEncodingTests PRIVATE c_std_11)
-        add_test(NAME cxdebugger_worker_software_encodings
-            COMMAND CXDebuggerWorkerSoftwareEncodingTests "${_cxdebugger_test_fixture}"
-                "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_elf64")
-        set_tests_properties(cxdebugger_worker_software_encodings PROPERTIES TIMEOUT 30 LABELS "breakpoints;worker")
+        cxdebugger_test(cxdebugger_project_launch tests/test_project_launch.c
+            TARGET CXDebuggerProjectTests LINK cxdebugger_worker
+            ARGS "${_cxdebugger_test_fixture}"
+            TIMEOUT 30)
+        cxdebugger_test(cxdebugger_worker_breakpoint_types tests/test_worker_breakpoint_types.c
+            TARGET CXDebuggerWorkerBreakpointTypeTests LINK cxdebugger_worker
+            ARGS "${_cxdebugger_test_fixture}"
+            TIMEOUT 30 LABELS "breakpoints;worker")
+        cxdebugger_test(cxdebugger_worker_breakpoint_access tests/test_worker_breakpoint_access.c
+            TARGET CXDebuggerWorkerBreakpointAccessTests LINK cxdebugger_worker
+            ARGS "${_cxdebugger_test_fixture}"
+            TIMEOUT 30 LABELS "breakpoints;worker")
+        cxdebugger_test(cxdebugger_worker_breakpoint_policy tests/test_worker_breakpoint_policy.c
+            TARGET CXDebuggerWorkerBreakpointPolicyTests LINK cxdebugger_worker
+            ARGS "${_cxdebugger_test_fixture}"
+            TIMEOUT 30 LABELS "breakpoints;worker")
+        cxdebugger_test(cxdebugger_worker_software_encodings tests/test_worker_software_encodings.c
+            TARGET CXDebuggerWorkerSoftwareEncodingTests LINK cxdebugger_worker
+            ARGS "${_cxdebugger_test_fixture}"
+                 "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_elf64"
+            TIMEOUT 30 LABELS "breakpoints;worker")
     endif()
     unset(_cxdebugger_test_fixture)
-    add_executable(CXDebuggerSnapshotTests tests/test_snapshot.c)
-    target_link_libraries(CXDebuggerSnapshotTests PRIVATE cxdebugger_worker)
-    add_test(NAME cxdebugger_snapshot COMMAND CXDebuggerSnapshotTests)
-    set_tests_properties(cxdebugger_snapshot PROPERTIES TIMEOUT 15)
-    add_executable(CXDebuggerTraceFormatTests tests/test_trace_format.c)
-    target_link_libraries(CXDebuggerTraceFormatTests PRIVATE cxdebugger_worker)
-    add_test(NAME cxdebugger_trace_format COMMAND CXDebuggerTraceFormatTests)
-    set_tests_properties(cxdebugger_trace_format PROPERTIES TIMEOUT 15)
+    cxdebugger_test(cxdebugger_snapshot tests/test_snapshot.c
+        TARGET CXDebuggerSnapshotTests LINK cxdebugger_worker
+        TIMEOUT 15)
+    cxdebugger_test(cxdebugger_trace_format tests/test_trace_format.c
+        TARGET CXDebuggerTraceFormatTests LINK cxdebugger_worker
+        TIMEOUT 15)
     if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|amd64|AMD64)$" AND XXDEBUG_WITH_NATIVE)
-        add_executable(CXDebuggerWorkerAttachTests tests/test_worker_attach.c)
-        target_link_libraries(CXDebuggerWorkerAttachTests PRIVATE cxdebugger_worker)
-        add_test(NAME cxdebugger_worker_attach COMMAND CXDebuggerWorkerAttachTests)
-        set_tests_properties(cxdebugger_worker_attach PROPERTIES TIMEOUT 20)
-        add_executable(CXDebuggerTraceTests tests/test_trace.c)
-        target_link_libraries(CXDebuggerTraceTests PRIVATE cxdebugger_worker)
-        add_test(NAME cxdebugger_trace
-            COMMAND CXDebuggerTraceTests
-                "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com"
-                "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_elf64"
-                "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_spin64")
-        set_tests_properties(cxdebugger_trace PROPERTIES TIMEOUT 60)
+        cxdebugger_test(cxdebugger_worker_attach tests/test_worker_attach.c
+            TARGET CXDebuggerWorkerAttachTests LINK cxdebugger_worker
+            TIMEOUT 20)
+        cxdebugger_test(cxdebugger_trace tests/test_trace.c
+            TARGET CXDebuggerTraceTests LINK cxdebugger_worker
+            ARGS "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com"
+                 "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_elf64"
+                 "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_spin64"
+            TIMEOUT 60)
     endif()
 endif()
 
@@ -427,33 +444,33 @@ if(BUILD_TESTING AND CXDEBUGGER_BUILD_TUI AND UNIX AND NOT CMAKE_CROSSCOMPILING)
     find_package(Python3 COMPONENTS Interpreter QUIET)
     set(_cxdebugger_tui_fixture "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
     if(Python3_Interpreter_FOUND AND EXISTS "${_cxdebugger_tui_fixture}")
-        add_test(NAME cxdebugger_tui_smoke
-            COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_tui_smoke.py"
-                $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_tui_fixture}"
-                --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-smoke")
-        set_tests_properties(cxdebugger_tui_smoke PROPERTIES TIMEOUT 45)
+        cxdebugger_test(cxdebugger_tui_smoke tests/test_tui_smoke.py
+            RUNNER "${Python3_EXECUTABLE}"
+            ARGS $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_tui_fixture}"
+                 --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-smoke"
+            TIMEOUT 45)
         if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|amd64|AMD64)$" AND XXDEBUG_WITH_NATIVE)
             set(_cxdebugger_elf_fixture "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_elf64")
             if(EXISTS "${_cxdebugger_elf_fixture}")
-                add_test(NAME cxdebugger_tui_elf_project
-                    COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_tui_elf_project.py"
-                        $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_elf_fixture}"
-                        --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-elf-project")
-                set_tests_properties(cxdebugger_tui_elf_project PROPERTIES TIMEOUT 45)
-                add_test(NAME cxdebugger_tui_trace
-                    COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_tui_trace.py"
-                        $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_elf_fixture}"
-                        --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-trace")
-                set_tests_properties(cxdebugger_tui_trace PROPERTIES TIMEOUT 45)
+                cxdebugger_test(cxdebugger_tui_elf_project tests/test_tui_elf_project.py
+                    RUNNER "${Python3_EXECUTABLE}"
+                    ARGS $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_elf_fixture}"
+                         --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-elf-project"
+                    TIMEOUT 45)
+                cxdebugger_test(cxdebugger_tui_trace tests/test_tui_trace.py
+                    RUNNER "${Python3_EXECUTABLE}"
+                    ARGS $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_elf_fixture}"
+                         --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-trace"
+                    TIMEOUT 45)
             endif()
             unset(_cxdebugger_elf_fixture)
             set(_cxdebugger_spin_fixture "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_spin64")
             if(EXISTS "${_cxdebugger_spin_fixture}")
-                add_test(NAME cxdebugger_tui_worker
-                    COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_tui_worker.py"
-                        $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_spin_fixture}"
-                        --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-worker")
-                set_tests_properties(cxdebugger_tui_worker PROPERTIES TIMEOUT 40)
+                cxdebugger_test(cxdebugger_tui_worker tests/test_tui_worker.py
+                    RUNNER "${Python3_EXECUTABLE}"
+                    ARGS $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_spin_fixture}"
+                         --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/tui-worker"
+                    TIMEOUT 40)
             endif()
             unset(_cxdebugger_spin_fixture)
         endif()
@@ -462,8 +479,8 @@ if(BUILD_TESTING AND CXDEBUGGER_BUILD_TUI AND UNIX AND NOT CMAKE_CROSSCOMPILING)
 endif()
 
 if(BUILD_TESTING AND UNIX AND NOT CMAKE_CROSSCOMPILING)
-    add_executable(CXDebuggerBookmarkLifetimeTests tests/test_bookmark_lifetime.c)
-    add_test(NAME cxdebugger_bookmark_lifetime COMMAND CXDebuggerBookmarkLifetimeTests)
+    cxdebugger_test(cxdebugger_bookmark_lifetime tests/test_bookmark_lifetime.c
+        TARGET CXDebuggerBookmarkLifetimeTests)
     find_package(Python3 COMPONENTS Interpreter QUIET)
     set(_cxdebugger_console_fixture "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test.com")
     set(_cxdebugger_console_elf "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin/test_elf64")
@@ -472,48 +489,48 @@ if(BUILD_TESTING AND UNIX AND NOT CMAKE_CROSSCOMPILING)
         if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|amd64|AMD64)$" AND XXDEBUG_WITH_NATIVE AND EXISTS "${_cxdebugger_console_elf}")
             list(APPEND _cxdebugger_console_options --elf "${_cxdebugger_console_elf}")
         endif()
-        add_test(NAME cxdebugger_console_smoke
-            COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_console_smoke.py"
-                $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_fixture}" ${_cxdebugger_console_options}
-                --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-smoke")
-        set_tests_properties(cxdebugger_console_smoke PROPERTIES TIMEOUT 90)
-        add_test(NAME cxdebugger_console_commands
-            COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_console_commands.py"
-                $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_fixture}" ${_cxdebugger_console_options}
-                --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-commands")
-        set_tests_properties(cxdebugger_console_commands PROPERTIES TIMEOUT 90)
+        cxdebugger_test(cxdebugger_console_smoke tests/test_console_smoke.py
+            RUNNER "${Python3_EXECUTABLE}"
+            ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_fixture}" ${_cxdebugger_console_options}
+                 --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-smoke"
+            TIMEOUT 90)
+        cxdebugger_test(cxdebugger_console_commands tests/test_console_commands.py
+            RUNNER "${Python3_EXECUTABLE}"
+            ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_fixture}" ${_cxdebugger_console_options}
+                 --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-commands"
+            TIMEOUT 90)
         if(_cxdebugger_console_options)
             set(_cxdebugger_breakpoint_ui_options)
             if(CXDEBUGGER_BUILD_TUI)
                 list(APPEND _cxdebugger_breakpoint_ui_options --tui $<TARGET_FILE:CXDebuggerTUI>)
             endif()
-            add_test(NAME cxdebugger_breakpoint_smoke
-                COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_breakpoint_types.py"
-                    $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
-                    --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-types")
-            set_tests_properties(cxdebugger_breakpoint_smoke PROPERTIES TIMEOUT 90 LABELS "breakpoints;smoke")
-            add_test(NAME cxdebugger_breakpoint_access_smoke
-                COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_breakpoint_access.py"
-                    $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
-                    --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-access")
-            set_tests_properties(cxdebugger_breakpoint_access_smoke PROPERTIES TIMEOUT 90 LABELS "breakpoints;smoke")
-            add_test(NAME cxdebugger_breakpoint_policy_smoke
-                COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_breakpoint_policy.py"
-                    $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
-                    --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-policy")
-            set_tests_properties(cxdebugger_breakpoint_policy_smoke PROPERTIES TIMEOUT 120 LABELS "breakpoints;smoke")
-            add_test(NAME cxdebugger_software_encodings_smoke
-                COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_software_encodings.py"
-                    $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
-                    --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/software-encodings")
-            set_tests_properties(cxdebugger_software_encodings_smoke PROPERTIES TIMEOUT 120 LABELS "breakpoints;smoke")
+            cxdebugger_test(cxdebugger_breakpoint_smoke tests/test_breakpoint_types.py
+                RUNNER "${Python3_EXECUTABLE}"
+                ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
+                     --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-types"
+                TIMEOUT 90 LABELS "breakpoints;smoke")
+            cxdebugger_test(cxdebugger_breakpoint_access_smoke tests/test_breakpoint_access.py
+                RUNNER "${Python3_EXECUTABLE}"
+                ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
+                     --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-access"
+                TIMEOUT 90 LABELS "breakpoints;smoke")
+            cxdebugger_test(cxdebugger_breakpoint_policy_smoke tests/test_breakpoint_policy.py
+                RUNNER "${Python3_EXECUTABLE}"
+                ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
+                     --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-policy"
+                TIMEOUT 120 LABELS "breakpoints;smoke")
+            cxdebugger_test(cxdebugger_software_encodings_smoke tests/test_software_encodings.py
+                RUNNER "${Python3_EXECUTABLE}"
+                ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" ${_cxdebugger_breakpoint_ui_options}
+                     --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/software-encodings"
+                TIMEOUT 120 LABELS "breakpoints;smoke")
             unset(_cxdebugger_breakpoint_ui_options)
             if(CXDEBUGGER_BUILD_TUI)
-                add_test(NAME cxdebugger_console_trace_parity
-                    COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_console_trace_parity.py"
-                        $<TARGET_FILE:CXDebugger> $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_console_elf}"
-                        --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-tui-parity")
-                set_tests_properties(cxdebugger_console_trace_parity PROPERTIES TIMEOUT 90)
+                cxdebugger_test(cxdebugger_console_trace_parity tests/test_console_trace_parity.py
+                    RUNNER "${Python3_EXECUTABLE}"
+                    ARGS $<TARGET_FILE:CXDebugger> $<TARGET_FILE:CXDebuggerTUI> "${_cxdebugger_console_elf}"
+                         --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-tui-parity"
+                    TIMEOUT 90)
             endif()
             if(CXDEBUGGER_BUILD_GUI)
                 find_program(CXDEBUGGER_XVFB_RUN xvfb-run)
@@ -522,41 +539,38 @@ if(BUILD_TESTING AND UNIX AND NOT CMAKE_CROSSCOMPILING)
                     # Keep this private display alive between consecutive GUI launches
                     # and short-lived xdotool queries during startup.
                     set(_cx_gui_screen "-screen 0 1280x1024x24 -noreset")
-                    add_test(NAME cxdebugger_breakpoint_gui_smoke
-                        COMMAND "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
-                            "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_breakpoint_types.py"
-                            $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
-                            --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-gui")
-                    set_tests_properties(cxdebugger_breakpoint_gui_smoke PROPERTIES TIMEOUT 90 LABELS "breakpoints;smoke;gui")
-                    add_test(NAME cxdebugger_breakpoint_access_gui_smoke
-                        COMMAND "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
-                            "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_breakpoint_access.py"
-                            $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
-                            --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-access-gui")
-                    set_tests_properties(cxdebugger_breakpoint_access_gui_smoke PROPERTIES TIMEOUT 90 LABELS "breakpoints;smoke;gui")
-                    add_test(NAME cxdebugger_breakpoint_policy_gui_smoke
-                        COMMAND "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
-                            "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_breakpoint_policy.py"
-                            $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
-                            --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-policy-gui")
-                    set_tests_properties(cxdebugger_breakpoint_policy_gui_smoke PROPERTIES TIMEOUT 120 LABELS "breakpoints;smoke;gui")
-                    add_test(NAME cxdebugger_software_encodings_gui_smoke
-                        COMMAND "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
-                            "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_software_encodings.py"
-                            $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
-                            --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/software-encodings-gui")
-                    set_tests_properties(cxdebugger_software_encodings_gui_smoke PROPERTIES TIMEOUT 120 LABELS "breakpoints;smoke;gui")
-                    add_test(NAME cxdebugger_console_gui_trace_parity
-                        COMMAND "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
-                            "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_console_gui_trace_parity.py"
-                            $<TARGET_FILE:CXDebugger> $<TARGET_FILE:CXDebuggerGUI> "${_cxdebugger_console_elf}"
-                            --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-gui-parity")
-                    set_tests_properties(cxdebugger_console_gui_trace_parity PROPERTIES TIMEOUT 90)
+                    cxdebugger_test(cxdebugger_breakpoint_gui_smoke tests/test_breakpoint_types.py
+                        RUNNER "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
+                        ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
+                             --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-gui"
+                        TIMEOUT 90 LABELS "breakpoints;smoke;gui")
+                    cxdebugger_test(cxdebugger_breakpoint_access_gui_smoke tests/test_breakpoint_access.py
+                        RUNNER "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
+                        ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
+                             --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-access-gui"
+                        TIMEOUT 90 LABELS "breakpoints;smoke;gui")
+                    cxdebugger_test(cxdebugger_breakpoint_policy_gui_smoke tests/test_breakpoint_policy.py
+                        RUNNER "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
+                        ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
+                             --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/breakpoint-policy-gui"
+                        TIMEOUT 120 LABELS "breakpoints;smoke;gui")
+                    cxdebugger_test(cxdebugger_software_encodings_gui_smoke tests/test_software_encodings.py
+                        RUNNER "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
+                        ARGS $<TARGET_FILE:CXDebugger> "${_cxdebugger_console_elf}" --gui $<TARGET_FILE:CXDebuggerGUI>
+                             --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/software-encodings-gui"
+                        TIMEOUT 120 LABELS "breakpoints;smoke;gui")
+                    cxdebugger_test(cxdebugger_console_gui_trace_parity tests/test_console_gui_trace_parity.py
+                        RUNNER "${CXDEBUGGER_XVFB_RUN}" -a -s "${_cx_gui_screen}" "${Python3_EXECUTABLE}"
+                        ARGS $<TARGET_FILE:CXDebugger> $<TARGET_FILE:CXDebuggerGUI> "${_cxdebugger_console_elf}"
+                             --artifacts "${CMAKE_CURRENT_BINARY_DIR}/test-artifacts/console-gui-parity"
+                        TIMEOUT 90)
                     # Keep scripted launches out of the user's Recent Files.
                     foreach(_gui_test cxdebugger_breakpoint_gui_smoke cxdebugger_breakpoint_access_gui_smoke
                             cxdebugger_breakpoint_policy_gui_smoke cxdebugger_software_encodings_gui_smoke cxdebugger_console_gui_trace_parity)
-                        file(MAKE_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/test-config/${_gui_test}")
-                        set_property(TEST ${_gui_test} APPEND PROPERTY ENVIRONMENT "XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/test-config/${_gui_test}")
+                        if(TEST "${_gui_test}")
+                            file(MAKE_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/test-config/${_gui_test}")
+                            set_property(TEST ${_gui_test} APPEND PROPERTY ENVIRONMENT "XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/test-config/${_gui_test}")
+                        endif()
                     endforeach()
                 endif()
             endif()
@@ -576,11 +590,11 @@ if(BUILD_TESTING AND NOT CMAKE_CROSSCOMPILING AND CMAKE_SYSTEM_NAME STREQUAL "Li
             if(_name MATCHES "freebsd")
                 continue()
             endif()
-            add_test(NAME cxdebugger_ds_${_name}
-                COMMAND "${Python3_EXECUTABLE}" -B "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_linux_ds.py"
-                    $<TARGET_FILE:CXDebugger> "${CXDEBUGGER_XXDEBUGSCRIPT_SOURCE_DIR}"
-                    "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin" "${_script}")
-            set_tests_properties(cxdebugger_ds_${_name} PROPERTIES TIMEOUT 210 LABELS "linux;ds" SKIP_RETURN_CODE 77)
+            cxdebugger_test(cxdebugger_ds_${_name} tests/test_linux_ds.py
+                RUNNER "${Python3_EXECUTABLE}" -B
+                ARGS $<TARGET_FILE:CXDebugger> "${CXDEBUGGER_XXDEBUGSCRIPT_SOURCE_DIR}"
+                     "${CXDEBUGGER_XXDEBUG_SOURCE_DIR}/tests/fixtures/bin" "${_script}"
+                TIMEOUT 210 LABELS "linux;ds" SKIP_RETURN_CODE 77)
         endforeach()
     endif()
 endif()
@@ -591,13 +605,25 @@ if(BUILD_TESTING AND TARGET CXDebuggerGUI AND NOT CMAKE_CROSSCOMPILING AND CMAKE
     if(PkgConfig_FOUND AND CXDEBUGGER_XVFB_RUN)
         pkg_check_modules(CX_GTK QUIET IMPORTED_TARGET gtk+-3.0)
         if(TARGET PkgConfig::CX_GTK)
+            cxdebugger_test(cxdebugger_script_dialog tests/test_script_dialog.c
+                TARGET CXDebuggerScriptDialogTests LINK xxwidgets::xxwidgets PkgConfig::CX_GTK
+                RUNNER "${CXDEBUGGER_XVFB_RUN}" -a
+                TIMEOUT 30 LABELS "linux;gui")
+            cxdebugger_test_files(_controls tests/event_fixture.c tests/test_gui_controls.c)
+        endif()
+        if(TARGET PkgConfig::CX_GTK AND _controls)
             add_library(CXDebuggerEventFixture MODULE tests/event_fixture.c)
             add_executable(CXDebuggerGuiControls tests/test_gui_controls.c)
             add_dependencies(CXDebuggerGuiControls CXDebuggerEventFixture)
             target_compile_definitions(CXDebuggerGuiControls PRIVATE CX_EVENT_LIBRARY="$<TARGET_FILE:CXDebuggerEventFixture>")
             target_link_libraries(CXDebuggerGuiControls PRIVATE ${CMAKE_DL_LIBS})
             target_link_libraries(CXDebuggerGuiControls PRIVATE cxdebugger_ui PkgConfig::CX_GTK)
+            set(_native_controls FALSE)
             if(XXDEBUG_WITH_NATIVE AND CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|amd64|AMD64)$")
+                cxdebugger_test_files(_native_controls tests/symbol_library.c tests/watch_demo.c
+                    tests/condition_demo.c tests/symbol_loader.c tests/symbol_demo.c)
+            endif()
+            if(_native_controls)
                 add_library(SymbolProbe MODULE tests/symbol_library.c)
                 add_executable(test_watch_elf tests/watch_demo.c)
                 target_link_options(test_watch_elf PRIVATE -nostartfiles -no-pie -Wl,-e,watch_entry)
@@ -712,4 +738,12 @@ if(BUILD_TESTING AND TARGET CXDebuggerGUI AND NOT CMAKE_CROSSCOMPILING AND CMAKE
             endforeach()
         endif()
     endif()
+endif()
+
+get_property(_missing DIRECTORY PROPERTY CXDEBUGGER_MISSING_TEST_FILES)
+if(_missing)
+    list(REMOVE_DUPLICATES _missing)
+    list(JOIN _missing "\n  " _missing_list)
+    message(WARNING "Incomplete CXDebugger test suite. Skipping tests with missing sources:\n  ${_missing_list}\n"
+        "Restore these files and reconfigure to enable the skipped tests.")
 endif()
